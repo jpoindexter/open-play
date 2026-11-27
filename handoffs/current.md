@@ -1,3 +1,11 @@
+## Current acceptance checkpoint —27 November2026
+
+Private0.1.153 remains the delivered candidate; its ASAR hash and Current launcher were rechecked. No Playback Test process was running at this refresh; the13November paused-session/native results below are historical evidence, not a current open-window observation. No product change, new build, playback, test suite or native input.
+
+Jason replied “Not now—keep audio muted.” One focused owner Sync/pop/visual/matched-volume listening gate remains; Hercules later. Reuse accepted53manual/jog/EQ/Cue/stop and109restart where unchanged. Repeat guard and153recording/fader-zero evidence retain their bounded scope. Four existing core/session/live cards now identify153; exact descriptions read back, history/criteria/model guidance preserved, none closed. Public152unchanged. [Checkpoint and re-entry](../docs/prototype/CORE_CHECKPOINT_2026-11-27.json).
+
+## Historical delivery evidence
+
 ## Current private core candidate0.1.153 —13 November2026
 
 Private153/source `cb49ea90` is current/default and open stopped. Recording Start/Stop ownership is included; actual packaged isolated buttons use one native recorder after rapid Start, finish a0.36s stereo WebM/Opus capture, then finish a subsequent capture. All109observed controls and8materialized previews retain their nodes. Exact archive/host inspection6/6. New Fader Start zero cancellation reuses the existing Play owner helper; one targeted regression RED→GREEN prevents a delayed silent restart/count/history change. No broad suite, layout/control removal or DSP rewrite.
