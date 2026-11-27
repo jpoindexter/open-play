@@ -4,6 +4,8 @@ Private0.1.153 remains the delivered candidate; its ASAR hash and Current launch
 
 Jason replied “Not now—keep audio muted.” One focused owner Sync/pop/visual/matched-volume listening gate remains; Hercules later. Reuse accepted53manual/jog/EQ/Cue/stop and109restart where unchanged. Repeat guard and153recording/fader-zero evidence retain their bounded scope. Four existing core/session/live cards now identify153; exact descriptions read back, history/criteria/model guidance preserved, none closed. Public152unchanged. [Checkpoint and re-entry](../docs/prototype/CORE_CHECKPOINT_2026-11-27.json).
 
+Inactive151generated build and named launcher retired after exact-path/hash/process/pushed-source/recovery review:563902976regular-file logical bytes. All279pre-153recovery files reverified; only153private build remains. Current153and installed public152ASAR hashes unchanged. No media/profile/recording/recovery removal or physical-space claim. [Cleanup receipt](../docs/prototype/INACTIVE_151_CLEANUP_2026-11-27.json).
+
 ## Historical delivery evidence
 
 ## Current private core candidate0.1.153 —13 November2026
