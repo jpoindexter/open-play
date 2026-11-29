@@ -24,7 +24,7 @@ export function createInstantDouble({state,engine,load,render=()=>{},notify=()=>
    await engine.setRate(deck,source.rate);
    if(!valid())return false;
    if(source.playing){
-    await engine.start(deck,{positionAt:when=>{
+    await engine.start(deck,{isCurrent:valid,positionAt:when=>{
      if(!valid()||!source.playing)throw new DOMException('Instant Double source changed.','AbortError');
      return engine.voiceClock(source,engine.voices.get(source.index))(when);
     }});

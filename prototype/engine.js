@@ -929,7 +929,7 @@ export class AudioEngine {
       else{this.pause(d,{preserveStemExit:true});d.position=position;}
       return;
     }
-    if(voice?.gridTimeline||voice?.renderWindow){
+    if(voice?.gridTimeline||voice?.renderWindow||voice?.liveKeylock){
       const prior=this.voiceClock(d,this.voices.get(d.index)),was=d.playing;d.position=this.position(d);d.loop=on;d.loopIn=start;d.loopOut=end;
       if(was)await restart({priorClock:prior,positionAt:at=>{const p=prior(at);return on&&p>=end?start+((p-start)%(end-start)+(end-start))%(end-start):p;}});
       return;

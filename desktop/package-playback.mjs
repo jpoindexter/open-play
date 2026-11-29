@@ -13,7 +13,7 @@ const sha=bytes=>createHash('sha256').update(bytes).digest('hex');
 const sourceCommit=git(['rev-parse','HEAD']).toString().trim();
 const get=file=>git(['show',`${sourceCommit}:${file}`]);
 const publicPreview=process.argv.includes('--public-preview');
-const version=publicPreview?'0.1.152':'0.1.154',name=publicPreview?'Open Play Preview':'Open Play Playback Test';
+const version=publicPreview?'0.1.152':'0.1.155',name=publicPreview?'Open Play Preview':'Open Play Playback Test';
 const port=publicPreview?18776:18775,bundle=publicPreview?'org.openplay.dj.preview':'org.openplay.dj.playback.localtest';
 const profile=publicPreview?'Open Play Preview':'Open Play Playback Test',partition=publicPreview?'persist:open-play-preview':'persist:open-play-playback-test';
 if(publicPreview){
@@ -87,6 +87,8 @@ This preview uses its own '${profile}' profile, '${partition}' session and port 
 
 Original source: MIT LICENSE. Included third-party materials retain their own terms; see LICENSE, NOTICE and prototype/vendor in this app's assets. No original user music is bundled; the four diagnostic WAVs are generated fixtures. This builder seals resources ad hoc; final release signing/notarization is a separate step.
 `:`# Core desktop test ${version}
+
+Instant Double now checks source/request ownership through the incoming backend acknowledgement. Replacing its source while waiting cannot commit obsolete incoming audio. Live Keylock loops prepare before retiring the playing voice and retain prior loop controls on preparation failure. Library restore waits for background analysis to finish or cancellation to settle, before reading or committing; its owned file selection clears for retry. Three focused actual-module regressions and an ordinary Double case are source evidence, not native failure-path, DSP, listening or hardware acceptance.
 
 Controller disconnect during a Fader Start waiting for Sync can no longer commit its obsolete prepared voice. Smart Sync now forwards caller ownership through engine preparation, including the post-acknowledgement commit guard. The actual-module disconnect regression and one ordinary aligned-fader check are scoped software evidence; native failure-path, PCM, listening and physical controller acceptance remain separate. No controls/layouts/previews or audio algorithm changed.
 

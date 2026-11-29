@@ -1,0 +1,81 @@
+{
+  "date": "2026-11-29",
+  "baseline": "e07b2ef57db014d707c13a839886ad73ff5831ab",
+  "scope": "Three actual-module core safety repairs. Controlled graph/clock/ACK or measurement/UI endpoints; no physical output or main session used.",
+  "fixes": [
+    {
+      "key": "CORE-DOUBLE-01",
+      "cardId": "ari:cloud:trello::card/workspace/6a8f03e71844a6c1103692dc/6b0c95c9b0601030a2711d50",
+      "url": "https://trello.com/c/a6NIvq5k/261-core-double-01-source-replacement-must-cancel-a-pending-instant-double",
+      "problem": "Instant Double from playing A reaches incoming B's Keylock ACK wait; actual A Load replaces its source. Double returns false yet the late ACK commits B's obsolete track/voice. Destination token remains unchanged, so caller ownership must reach the engine commit guard.",
+      "repair": "Pass existing valid predicate as isCurrent to engine.start; preserve positionAt and all existing track/token/controller/seek guards.",
+      "test": "prototype/instant-double-source-load.test.mjs"
+    },
+    {
+      "key": "CORE-LOOP-01",
+      "cardId": "ari:cloud:trello::card/workspace/6a8f03e71844a6c1103692dc/6b0c95ca3bbb262a89fff29b",
+      "url": "https://trello.com/c/81FREjgK/262-core-loop-01-failed-keylock-loop-preparation-must-retain-playing-audio",
+      "problem": "A committed live-Keylock voice is paused/disposed before preparing its replacement loop. A rejected buffer request then leaves silence and newly changed loop controls instead of retaining the old voice/loop.",
+      "repair": "Include liveKeylock in the existing prepare-before-retire loop branch, using its existing priorClock/future position mapping and track/voice/token-owned rollback. Raw/scratch paths remain unchanged.",
+      "test": "prototype/loop-live-preparation.test.mjs"
+    },
+    {
+      "key": "CORE-RESTORE-01",
+      "cardId": "ari:cloud:trello::card/workspace/6a8f03e71844a6c1103692dc/6b0c95cc52e732fad6e4523a",
+      "url": "https://trello.com/c/zYwNkVnC/263-core-restore-01-library-restore-must-wait-for-pending-analysis",
+      "problem": "An older explicit analysis can overwrite and durably save over freshly restored BPM/key/warp metadata when the backup's revision/live scalar values match the old analysis snapshot.",
+      "repair": "Reject restore while analysis is active, both before reading the file and after awaiting it. Existing analysis flag covers active and queued work through persistence. Do not mutate backup revisions/metadata or silently cancel analysis. Clear only current owned file input in finally so the same backup can be selected on retry.",
+      "test": "prototype/library-restore-analysis.test.mjs"
+    }
+  ],
+  "execution": {
+    "newDistinctTargetedRegressions": 3,
+    "adjacentExistingNormalDoubleCase": 1,
+    "instantDouble": "Parent executed GREEN; same actual sourceLoad changes source while incoming token stays unchanged. No stale incoming voice, disposed adapter, replacement source state retained.",
+    "loop": "Parent executed GREEN after correcting a test-only WeakMap.size assertion to has(deck). Failed buffer preparation retains exact old liveKeylock voice/adapter/play/rate/prior loop.",
+    "restore": "Agent RED→GREEN then parent reran the affected single case after adding owned-input reset; exact metadata/revision restored only on explicit retry after analysis finishes. Both pre-read and post-await analysis guards exercised.",
+    "broadSuiteOrSoakRerun": false,
+    "helperError": "Loop test originally asserted size on a WeakMap; fixed fixture cleanup, not a product failure."
+  },
+  "independentReview": {
+    "instantDouble": "Separate loop investigator confirmed caller predicate reaches engine post-ACK guard; no concrete blocker.",
+    "loop": "Separate InstantDouble investigator confirmed priorClock/owned rollback/preparation before old retirement; raw/scratch branches retained.",
+    "restore": "Separate investigator confirmed analysis flag lifetime through queued persistence, synchronous commit boundary, and owned file input reset."
+  },
+  "preservation": {
+    "runtimeDependenciesAdded": 0,
+    "controlsRemoved": 0,
+    "waveformRenderersChanged": 0,
+    "layoutOrStyleChanges": 0,
+    "backupRevisionRewriting": false,
+    "originalMusicOrMainProfileUsed": false,
+    "physicalAudioPlayback": false
+  },
+  "modularity": {
+    "newTestLines": [
+      48,
+      57,
+      63
+    ],
+    "instantDoubleModuleLines": 36,
+    "packagerLines": 177,
+    "legacyDebt": "Existing AudioEngine and panels remain tracked MOD-001 size debt; changes reuse existing ownership/preparation/restore boundaries without a broad refactor."
+  },
+  "candidate": {
+    "version": "0.1.155",
+    "state": "Source prepared; package/native delivery recorded separately",
+    "public152Unchanged": true
+  },
+  "remaining": [
+    "Native interrupted Double/start ACK path",
+    "Successful real-DSP live-loop transition and musical quality",
+    "Native picker retry/cancellation path",
+    "Owner Sync/pop/visual/matched-volume listening",
+    "Hercules/headphone routing"
+  ],
+  "privateEvidence": [
+    "local-evidence/instant-double-source-load-155/",
+    "local-evidence/core-155-loop-preparation/",
+    "local-evidence/core-library-review-2026-11-29/"
+  ]
+}

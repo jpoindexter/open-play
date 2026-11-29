@@ -428,6 +428,8 @@ export function createPanels(a) {
           const generation=++restoreGeneration;
           const owned=()=>generation===restoreGeneration&&restoreInput.isConnected&&$("#modal")?.open&&$("#restore-library")===restoreInput;
           const requireIdle=()=>{
+            if(s.analysis)
+              throw new Error("Wait for analysis to finish or cancel it before restoring a library backup. Nothing was restored.");
             if(s.decks.some(d=>d.playing||d.playQueued||d.processing)||s.samples?.some(bank=>bank.some(slot=>slot.playing)))
               throw new Error("Pause decks and samples and wait for playback preparation to finish before restoring a library backup. Nothing was restored.");
           };
@@ -460,6 +462,8 @@ export function createPanels(a) {
               : "Metadata restored in this session only. Saving failed; export a backup before closing.";
           } catch (err) {
             if(owned())$("#library-tool-result").textContent = err.message;
+          } finally {
+            if(owned())restoreInput.value="";
           }
         };
         $("#find-duplicates").onclick = () => {
