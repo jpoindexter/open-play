@@ -1,3 +1,11 @@
+## Current private core candidate0.1.154 —29 November2026
+
+Jason requested continued software work without listening. Reproduced a delayed Fader Start disconnect: owner token2 predates deferred Sync engine token3, so disconnect skips pause and a later Keylock ACK commits playback. Existing caller ownership now reaches the shared engine preparation/post-ACK commit predicate. One new actual-module RED→GREEN regression and one ordinary aligned-fader/back-cue check pass; controlled graph/clock/WebMIDI/adapterACK, no PCM/physical proof. Six line substitutions, no runtime dependency/DSP algorithm/rendering/style/control/preview changes;73-line focused regression, existing legacy size debt remains explicit.
+
+Private154/source `c5a639c1`, ASAR `767d5f96…`, exact archive/host inspection6/6. Actual native stopped startup retains25rows,6.927/206.068s,master−10.08dB,2Play/2tempo/6EQ/2level and12visible previews. Two stable observations/meter−infinity; no main Play/Sync/Cue/Record or injected native failure path. Closed280-file221735936B recovery matched hashes/sizes/mtimes/separate inodes. System output0%/Mute1 before/after, not continuous-mute proof; owned Settings quit and desktop reservation released.
+
+Current/Playback/named154launchers target154. Current154and single153rollback retained; stage absent, no Downloads/media/profile/recording/recovery deletion; public152unchanged. CORE-FADER-02 meets its narrow source/package criterion; five broader updated cards stay open. Native delayed-ACK race, owner musical Sync/pop/visual/matched-volume and Hercules remain separate gates. Prior53/109/150/153evidence reused where unchanged; no broad suite/soak. [Exact delivery and limits](./docs/prototype/DESKTOP_154_CORE_2026-11-29.json).
+
 ## Current acceptance checkpoint —27 November2026
 
 Private0.1.153 remains the delivered candidate; its ASAR hash and Current launcher were rechecked. No Playback Test process was running at this refresh; the13November paused-session/native results below are historical evidence, not a current open-window observation. No product change, new build, playback, test suite or native input.

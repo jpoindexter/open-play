@@ -1,0 +1,85 @@
+{
+  "date": "2026-11-29",
+  "version": "0.1.154",
+  "channel": "Private Playback Test; public152unchanged",
+  "sourceCommit": "c5a639c1d595ed707b8dab5aa87c272436350cc5",
+  "asarSHA256": "767d5f96edbbd5b73f488371d45e4cb6f2843aa94e83f20b99aa11cbf2c86767",
+  "sourceFixReceipt": "FADER_DISCONNECT_154_2026-11-29.json",
+  "packageInspection": {
+    "completed": true,
+    "passed": 6,
+    "failed": 0
+  },
+  "nativeStartup": {
+    "executed": "Exact154native start and two stable main AX observations; no main Play/Sync/Cue/Record or failure-path injection",
+    "tracks": 25,
+    "positionsSeconds": [
+      6.927,
+      206.068
+    ],
+    "masterDB": -10.08,
+    "playControls": 2,
+    "tempoControls": 2,
+    "eqControls": 6,
+    "channelLevelFaders": 2,
+    "materializedPreviews": 12,
+    "masterMeter": "negative infinity observed",
+    "wholeMetadataExportCompared": false,
+    "nativeDelayedAckFailurePathExecuted": false
+  },
+  "closedProfileBackup": {
+    "files": 280,
+    "logicalBytes": 221735936,
+    "hashSizeMtimeEqual": true,
+    "separateInodes": true,
+    "playbackProcessAbsent": true,
+    "backup": "local-evidence/profile-recovery/pre-fader-disconnect-154"
+  },
+  "sourceVerification": {
+    "newDisconnectRegression": "One RED failure before repair, one GREEN pass after; actual engine/SmartSync/FaderStart/MIDI and extracted panels state callback with controlled graph/clock/ACK",
+    "ordinaryAlignedFader": "One existing affected check pass",
+    "broadSuite": false,
+    "independentReadOnlyReview": "Committed voice end/error callbacks do not retain caller predicate; token/controller guards still protect newer transport. No new Repeat defect found; no clean Repeat test rerun."
+  },
+  "mute": {
+    "outputDevice": "MacBook Pro Speakers",
+    "outputPercentBeforeAfter": 0,
+    "systemMuteBeforeAfter": true,
+    "continuousMuteClaim": false,
+    "newAudioPlayback": false
+  },
+  "preserved": [
+    "All controls/layouts/library previews; no rendering/style edits",
+    "Original music, profiles, recordings and every recovery",
+    "Public152app/installer; no publication",
+    "Prior153recording and53/109listening evidence where unchanged"
+  ],
+  "launchers": [
+    "Start Open Play Current Test.command",
+    "Start Open Play Playback Test.command",
+    "Start Open Play Playback Test 0.1.154.command"
+  ],
+  "retention": {
+    "privateBundles": [
+      "0.1.154 current",
+      "0.1.153 single rollback"
+    ],
+    "stageDirectoryAbsent": true,
+    "newDownloads": 0,
+    "newRuntimeDependencies": 0
+  },
+  "nativeCleanup": "Owned System Settings normally quit after final mute observation. Native reservation released. Main154left stopped. No other app/window/data touched.",
+  "trelloReadbackReceipt": "DESKTOP_154_TRELLO_2026-11-29.json",
+  "remaining": [
+    "Actual native delayed-ACK/disconnect failure path",
+    "Owner musical Sync/pop/visual/matched-volume listening",
+    "Hercules/headphone hardware later"
+  ],
+  "notClaimed": [
+    "Full core completion",
+    "Generic Sync-pop/stall resolution",
+    "Physical controller or musical timing quality",
+    "All layouts visually rerun",
+    "Crash/file-save/error recovery"
+  ]
+}
