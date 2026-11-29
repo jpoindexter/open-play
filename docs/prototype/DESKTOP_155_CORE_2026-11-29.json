@@ -1,0 +1,70 @@
+{
+  "date": "2026-11-29",
+  "version": "0.1.155",
+  "sourceCommit": "2757769b2d1b8af3a7d67345466619e970ef9aa2",
+  "archiveSHA256": "d0a2752ceae123cfe74caec3e17d80addb4c663579dfed0caf63c3ec86c2ff21",
+  "repairs": [
+    "CORE-DOUBLE-01: source replacement cancels pending Instant Double before voice commit",
+    "CORE-LOOP-01: failed live-Keylock loop preparation retains the playing voice and prior loop",
+    "CORE-RESTORE-01: reject backup restore while analysis owns pending metadata; allow same-file retry"
+  ],
+  "sourceEvidence": "CORE_SAFETY_155_2026-11-29.json",
+  "packageEvidence": "desktop-0.1.155-playback-core-safety-inspection.json",
+  "archiveHostChecks": {
+    "passed": 6,
+    "failed": 0,
+    "scope": "Exact immutable archive/module bytes and controlled host callbacks; not native failure injection or sound quality"
+  },
+  "nativeDelivery": {
+    "previous154RecordingIdleObserved": true,
+    "normalQuitAndProcessAbsence": true,
+    "closedProfileBackup": {
+      "files": 281,
+      "logicalBytes": 221736117,
+      "hashSizeMtimeEqual": true,
+      "separateInodes": true,
+      "playbackProcessAbsent": true,
+      "backup": "local-evidence/profile-recovery/pre-core-safety-155"
+    },
+    "settled155WindowObserved": true,
+    "trackPositionsSeconds": [
+      6.927,
+      206.068
+    ],
+    "libraryRows": 25,
+    "controls": {
+      "play": 2,
+      "tempo": 2,
+      "eq": 6,
+      "level": 2,
+      "materializedLibraryPreviews": 12
+    },
+    "masterDB": -10.08,
+    "masterMeter": "negative infinity",
+    "autoplay": false,
+    "syncAndTempoResetOnRestore": true,
+    "mainPlaySyncCueRecordStartInvoked": false,
+    "initialTransientBaseLayout": "Initial snapshot preceded async layout hydration; settled AX and screenshot show streamlined layout, mixer, deck and library waveforms. No settings change.",
+    "systemSound": "Final native Sound observation: MacBook Pro Speakers, output 0%, Mute checked. Mute was unchecked at the first final observation and was explicitly checked; no continuous-mute claim.",
+    "privateEvidence": [
+      "local-evidence/desktop-155/settled155.ax.txt",
+      "local-evidence/desktop-155/settled155.png",
+      "local-evidence/desktop-155/sound-after155.ax.txt"
+    ]
+  },
+  "retention": {
+    "current155": true,
+    "rollback154": true,
+    "publicSignedNotarized152Unchanged": true,
+    "inactive153Cleanup": "INACTIVE_153_CLEANUP_2026-11-29.json",
+    "temporaryBuildStageRemoved": true,
+    "musicRecordingsRecoveryDeleted": false
+  },
+  "remaining": [
+    "Native interrupted Double and picker retry/cancellation failure paths",
+    "Successful real-DSP live-loop transition and musical quality",
+    "Owner Sync/pop/visual/matched-volume listening",
+    "Hercules and independent headphone routing"
+  ],
+  "fullCoreComplete": false
+}
