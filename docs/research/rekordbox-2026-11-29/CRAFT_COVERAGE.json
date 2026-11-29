@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "as_of": "2026-11-29",
+  "kind": "EXECUTED_CRAFT_BUILTIN_STATIC_METADATA_NOT_FEATURE_RUNTIME",
+  "tool": {
+    "method": "official_standalone_CLI_same_engine_not_desktop_GUI",
+    "name": "Craft Anything",
+    "version": "0.6.1",
+    "operation": "apple_macho_show",
+    "engine": "builtin",
+    "release_tag": "v0.6.1",
+    "release_commit": "48a9c5a60ff83ff620f98661339be6281a7debc6",
+    "cli_sha256": "025da1b7ca4c7e63b0d845ffab744131cc3c92dbea799b1ddd23cee4033f0091",
+    "release_url": "https://github.com/storytold/craft-anything/releases/tag/v0.6.1"
+  },
+  "acquisition": {
+    "official_zip_bytes": 27891145,
+    "official_zip_sha256": "ddbae05f52a5526e149f656b0b44cf73a60ad9ec0a33d718f330bf231b988c2f",
+    "github_asset_digest_matches": true,
+    "published_SHA256SUMS_matches": true,
+    "codesign_strict_verification": "executed_pass",
+    "developer_id": "Learning Machines LLC",
+    "team_id": "DJ6XS33FX8",
+    "detached_checksum_signature_verified": false,
+    "notarization_assessment_executed": false
+  },
+  "target": {
+    "product": "rekordbox",
+    "version": "7.2.20.0354",
+    "executable_bytes": 303580240,
+    "executable_sha256": "9ba711a0d928a9277fab82545172b24bf14d7ecb877f31eb4dcca54965c00e05",
+    "selected_architecture": "arm64",
+    "selected_slice_offset": 167755776,
+    "selected_slice_bytes": 135824464,
+    "architectures": [
+      "x86_64",
+      "arm64"
+    ]
+  },
+  "execution": {
+    "exit_code": 0,
+    "elapsed_seconds": 1.112,
+    "target_inspection_calls": 2,
+    "per_invocation_deep": true,
+    "import_export_limit": 3,
+    "offset": 0,
+    "isolated_config_override_verified_in_official_release_source": true,
+    "isolated_config_files_created": [],
+    "normal_profile_unchanged": true,
+    "fourteen_personal_patch_files_unchanged": true,
+    "target_bytes_unchanged": true,
+    "provider_AI_calls": 0,
+    "desktop_UI_actions": 0,
+    "rebuilds": 0,
+    "elapsed_seconds_scope": "apple_macho_show_only",
+    "total_inspection_seconds": 23.201
+  },
+  "result": {
+    "evidence_id": "ev_eb458f2a9c2892a2649b52d925211ad98bc2fbb5e5c6bba63e8ffbc47b3eb47f",
+    "authority": "original-files",
+    "confidence": "observed",
+    "coverage": {
+      "examined": 3,
+      "next_offset": 3,
+      "status": "partial",
+      "total": 9268
+    },
+    "load_commands": 75,
+    "declared_libraries": 54,
+    "run_path_entries": 4,
+    "unique_run_paths": 3,
+    "imports_total": 1673,
+    "exports_total": 9268,
+    "imports_returned": 3,
+    "exports_returned": 3,
+    "file_declared_minimum_macos": "12.0.0",
+    "file_declared_sdk": "13.3.0",
+    "selected_library_declarations": [
+      "@rpath/libonnxruntime.1.18.0.dylib",
+      "@rpath/libtensorflow_cc.2.dylib",
+      "@rpath/libtensorflow_framework.2.dylib"
+    ]
+  },
+  "reference_evidence_class": "static_declared",
+  "feature_runtime_executed": false,
+  "open_play_acceptance": "not_tested",
+  "full_parity_verified": false,
+  "raw_evidence": {
+    "path": "local-evidence/rekordbox-2026-11-29/craft-anything/inspection-result.json",
+    "sha256": "1fc122f89c2d2781353aaee3aa37ca9257520fc08efd7be5c5602dc7e9719562",
+    "receipt": "local-evidence/rekordbox-2026-11-29/craft-anything/inspection-receipt.json",
+    "strings_result": {
+      "path": "local-evidence/rekordbox-2026-11-29/craft-anything/strings-result.json",
+      "sha256": "8aa6e4e2485a6262d3de0b5a879076b2d92b6de7aba31d63c1cc784b0d19bbc5"
+    }
+  },
+  "limitations": [
+    "Built-in static tools only; inspected machine code was not executed.",
+    "Import/export page is partial:3examined,next_offset3,total9268; no further page requested.",
+    "Load-command dependencies do not prove model use, feature behavior, current OS compatibility, or algorithm quality.",
+    "No Ghidra/Hopper engines invoked by Craft; existing shared analysis runtimes/configs preserved.",
+    "Local dirty Craft source checkout was inspected read-only and was not built, updated, reset or used as the executed CLI."
+  ],
+  "feature_string_query": {
+    "operation": "native_strings_find",
+    "evidence_id": "ev_dd1cd220cceae07d0393ab965b14571a2bd74297dd824ddd2ed4d89bbc547488",
+    "exit_code": 0,
+    "elapsed_seconds": 22.089,
+    "wall_time_limit_seconds": 30,
+    "params": {
+      "case_sensitive": false,
+      "limit": 8,
+      "mode": "regex",
+      "offset": 0,
+      "pattern": "Vocal Position Detection|CUE Analysis|Key Analysis|ACOUSTID"
+    },
+    "engine": "builtin",
+    "target_sha256": "9ba711a0d928a9277fab82545172b24bf14d7ecb877f31eb4dcca54965c00e05",
+    "tool_reported_coverage": {
+      "examined": 0,
+      "status": "complete",
+      "total": 0
+    },
+    "returned_matches": 0,
+    "outcome": "SEARCH_INDEX_COVERAGE_DISCREPANCY_NOT_FEATURE_ABSENCE",
+    "positive_byte_crosscheck": [
+      {
+        "label": "Key Analysis",
+        "file_offset": 87921646,
+        "sha256": "9ba711a0d928a9277fab82545172b24bf14d7ecb877f31eb4dcca54965c00e05"
+      },
+      {
+        "label": "ACOUSTID ID",
+        "file_offset": 88570100,
+        "sha256": "9ba711a0d928a9277fab82545172b24bf14d7ecb877f31eb4dcca54965c00e05"
+      },
+      {
+        "label": "ACOUSTID FINGERPRINT",
+        "file_offset": 88570124,
+        "sha256": "9ba711a0d928a9277fab82545172b24bf14d7ecb877f31eb4dcca54965c00e05"
+      }
+    ],
+    "crosscheck_scope": "Exact short labels re-read at already indexed file offsets; no additional Craft invocation.",
+    "limitations": [
+      {
+        "code": "data_sections_only",
+        "message": "only strings stored in the file are searched (absence is not proof)"
+      }
+    ],
+    "interpretation": "The zero-match result conflicts with short strings present in the same original executable. Cause is unestablished; do not infer missing features or acoustic-identification service support. No retry or thin-slice search was run."
+  },
+  "cleanup": {
+    "removed_download_duplicate": "craft-anything-cli-0.6.1-macos-universal.zip",
+    "bytes_removed": 27891145,
+    "verified_sha256": "ddbae05f52a5526e149f656b0b44cf73a60ad9ec0a33d718f330bf231b988c2f",
+    "retained_cli_sha256": "025da1b7ca4c7e63b0d845ffab744131cc3c92dbea799b1ddd23cee4033f0091",
+    "retained_tool_licenses": [
+      "LICENSE-MIT",
+      "LICENSE-APACHE",
+      "NOTICE"
+    ],
+    "raw_receipts_retained": true,
+    "source_repository_touched": false
+  }
+}

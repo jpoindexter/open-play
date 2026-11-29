@@ -1,0 +1,119 @@
+{
+  "schema_version": 1,
+  "observation_id": "RB20261129-GHIDRA-COVERAGE",
+  "observed_at": "2026-11-29T20:59:34.678026+00:00",
+  "scope": "Ghidra method and coverage only; separate from the current UI/static overlays and parent-owned Hopper results",
+  "provenance": "executed",
+  "result": "provider_timeout_after_two_bounded_attempts",
+  "reference_evidence_class": "unobserved",
+  "feature_inventory_returned": false,
+  "feature_match_count": null,
+  "full_parity_verified": false,
+  "target": {
+    "version": "7.2.20.0354",
+    "universal_binary_sha256": "9ba711a0d928a9277fab82545172b24bf14d7ecb877f31eb4dcca54965c00e05",
+    "arm64_slice_sha256": "27c0764ed4a465333bdc43bf212840c7447d585199265ba459eeed5296ddd37a",
+    "arm64_slice_container_file_offset": 167755776,
+    "arm64_slice_bytes": 135824464
+  },
+  "toolchain": {
+    "rea": "6.8.0 personal maintenance build (preserved)",
+    "ghidra": "12.1.4",
+    "jdk": "Temurin 21.0.13+9 macOS aarch64",
+    "provisioning_executed": true,
+    "official_archive_sha256": {
+      "ghidra_12.1.4_PUBLIC_20260921.zip": "ddac49f903da9d5bac833e5cc79395098b9c33cfd3279be5f31bd00387d2d4db",
+      "OpenJDK21U-jdk_aarch64_mac_hotspot_21.0.13_9.tar.gz": "bf036b35b071bfb2f54f2c0af8ee8d88afa95ee6eb3dce02c0f94cfc2524d04a"
+    },
+    "native_tools_sha256": {
+      "decompile": "783c318cd9c6a65cfbc31908d2503a0886c9484cca57017558e55daca934ee36",
+      "sleigh": "6f910ed2739f8a158acb9da32ee6c09bb26e36ddb86c5c919a7ba53b3767e10b"
+    },
+    "persistent_registration_changed": false,
+    "per_process_configuration_only": true
+  },
+  "method": {
+    "target_executed": false,
+    "slice_extraction": "Apple lipo -thin arm64, exact container byte range verified",
+    "heap_limit": "2G (observed JVM -Xmx2G)",
+    "observed_gc_threads": 2,
+    "observed_compiler_threads": 2,
+    "analysis_coverage_changed": false,
+    "decompile_all_requested": false,
+    "pseudocode_export_requested": false,
+    "auto_analysis_may_use_decompiler": true
+  },
+  "attempts": [
+    {
+      "operation": "REA CLI search strings, combined feature regex",
+      "provider_startup_timeout_ms": "330000",
+      "elapsed_seconds": 335.41,
+      "exit_code": 1,
+      "result_code": "provider_timeout",
+      "feature_match_count": null,
+      "raw_evidence": "local-evidence/rekordbox-2026-11-29/ghidra/feature-strings.raw.json"
+    },
+    {
+      "operation": "REA CLI search strings, combined feature regex",
+      "provider_startup_timeout_ms": "900000",
+      "elapsed_seconds": 906.06,
+      "exit_code": 1,
+      "result_code": "provider_timeout",
+      "feature_match_count": null,
+      "raw_evidence": "local-evidence/rekordbox-2026-11-29/ghidra/feature-strings-retry.raw.json"
+    }
+  ],
+  "executed_observations": {
+    "loader": "Mac OS X Mach-O",
+    "language_compiler": "AARCH64:LE:64:AppleSilicon:default",
+    "chained_pointers_fixed": 282087,
+    "additional_files_imported": 0,
+    "last_observed_phase": "DecompilerSwitchAnalyzer",
+    "byte_read_warning_observed": true,
+    "out_of_memory_confirmed": false
+  },
+  "separate_symbol_check": {
+    "method": "Apple nm -gU, ordinary shell evidence, not Ghidra/REA",
+    "global_defined_symbol_lines": 9268,
+    "beatport_playlist_symbol_lines": 23,
+    "excluded_lexical_matches": {
+      "sample_rate_not_sampler": 19,
+      "taglib_module_bpm_metadata_not_tempo_analysis": 3,
+      "icu_decimal_quantize_not_dj_quantization": 1
+    },
+    "evidence_class": "static_declared",
+    "behavior_verified": false
+  },
+  "limitations": [
+    "No completed Ghidra feature inventory or procedure search was returned. Match count is unknown, not zero.",
+    "Import and analysis progress do not establish completed analysis, reachable controls, enabled tiers, audio behavior or Open Play implementation.",
+    "Only the arm64 slice was inspected; x86_64 and external libraries remain outside this method.",
+    "Default Ghidra analysis invoked its decompiler internally; no decompile-all or pseudocode export was requested.",
+    "A byte-read warning occurred during analysis; complete output and memory cause remain unresolved.",
+    "No further retry was performed after the 900000 ms result."
+  ],
+  "cleanup": {
+    "all_observed_owned_cli_and_jvm_pids_absent": true,
+    "both_owned_runtime_and_socket_roots_absent": true,
+    "runtime_parent_empty": true,
+    "original_app_and_analysis_inputs_hash_unchanged": true,
+    "patched_rea_launcher_hash_unchanged": true,
+    "disposable_logical_bytes_removed": 779946261,
+    "retained_ignored_area_approx_gib": 1.6,
+    "retained_usable_tools_approx_gib": 1.19
+  },
+  "evidence_index": [
+    "local-evidence/rekordbox-2026-11-29/ghidra/provisioning.json",
+    "local-evidence/rekordbox-2026-11-29/ghidra/arm64-slice-provenance.json",
+    "local-evidence/rekordbox-2026-11-29/ghidra/feature-strings.raw.json",
+    "local-evidence/rekordbox-2026-11-29/ghidra/feature-strings-retry.raw.json",
+    "local-evidence/rekordbox-2026-11-29/ghidra/ghidra-retry-progress.log",
+    "local-evidence/rekordbox-2026-11-29/ghidra/final-cleanup-integrity.json"
+  ],
+  "official_sources": [
+    "https://github.com/NationalSecurityAgency/ghidra/releases/tag/Ghidra_12.1.4_build",
+    "https://raw.githubusercontent.com/NationalSecurityAgency/ghidra/Ghidra_12.1.4_build/GhidraDocs/GettingStarted.md",
+    "https://github.com/adoptium/temurin21-binaries/releases/tag/jdk-21.0.13%2B9",
+    "https://adoptium.net/installation/archives/"
+  ]
+}
