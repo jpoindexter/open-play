@@ -1,3 +1,4 @@
+import {createMixRecordingFeedback} from './mix-recording-feedback.js';
 import {showHelp} from './help-panel.js';
 import {createPerformancePanelNavigation} from './performance-panel-navigation.js';
 import {createSessionPanels} from './session-panels.js';
@@ -56,6 +57,7 @@ export function createPanels(a) {
     stemPreparation,
     stemCrate,
   } = a;
+  const syncMixRecording=createMixRecordingFeedback({state:s,engine,$,notify});
   let activeSettings = "DJ Preferences",
     activeProvider = "Spotify",
     videoPhase = 0,
@@ -1344,7 +1346,7 @@ export function createPanels(a) {
     };
     $("#record-toggle").onclick = async () => {
       try {
-        if (engine.recording) s.recordBlob = await engine.recordStop();
+        if (engine.recording) {const blob=await engine.recordStop();if(blob?.size)s.recordBlob=blob;}
         else await engine.recordStart();
         refresh();
       } catch (e) {
@@ -2150,6 +2152,7 @@ export function createPanels(a) {
       $("#flip-on").classList.toggle("active", !!f.on);
     }
 
+    syncMixRecording();
     if ($("#record-time") && engine.recording)
       $("#record-time").textContent = time(
         engine.ctx.currentTime - engine.recordStarted,

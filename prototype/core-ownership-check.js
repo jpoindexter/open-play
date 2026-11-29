@@ -1,3 +1,4 @@
+import {runMixRecordingInterruptionCheck} from './mix-recording-interruption-check.js';
 import {runOutputLevelCheck} from './output-level-check.js';
 import {runMixRecordingCheck} from './mix-recording-check.js';
 import {runPlayingControlsCheck} from './playing-controls-check.js';
@@ -215,6 +216,9 @@ async function boot(){
  const recordingButton=document.createElement('button');recordingButton.textContent='Run muted recording Start/Stop check';recordingButton.id='mix-recording-run';
  recordingButton.onclick=async()=>{disableRuns();const report=await runMixRecordingCheck(window.openPlay);$('#ownership-result').value=JSON.stringify(report);$('#ownership-status').textContent=report.completed?'Recording Start/Stop check passed; all audio stopped':'Recording check failed: '+report.error?.message;};
  $('#ownership-status').before(recordingButton);
+ const interruptionButton=document.createElement('button');interruptionButton.textContent='Run muted interrupted recording check';interruptionButton.id='mix-recording-interruption-run';
+ interruptionButton.onclick=async()=>{disableRuns();const report=await runMixRecordingInterruptionCheck(window.openPlay);$('#ownership-result').value=JSON.stringify(report);$('#ownership-status').textContent=report.completed?'Interrupted recording recovery passed; all audio stopped':'Interrupted recording check failed: '+report.error?.message;};
+ $('#ownership-status').before(interruptionButton);
  $('#active-analysis-run').onclick=runActiveAnalysis;$('#active-analysis-run').disabled=false;
  $('#simple-grid-run').onclick=()=>runSimpleGrid();$('#simple-grid-run').disabled=false;
  $('#simple-master-run').onclick=()=>runSimpleGrid('choose-master');$('#simple-master-run').disabled=false;

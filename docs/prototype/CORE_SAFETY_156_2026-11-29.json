@@ -1,0 +1,75 @@
+{
+  "date": "2026-11-29",
+  "baseline": "892d856430bd5f697debf8cce6bd4153dd463dff",
+  "candidate": "0.1.156",
+  "scope": "Two bounded core software repairs; preserve every control/layout/waveform preview, muted unattended work.",
+  "fixes": [
+    {
+      "key": "REC-FIX-02",
+      "id": "ari:cloud:trello::card/workspace/6a8f03e71844a6c1103692dc/6b0c9cc59d87da1b980dfd2c",
+      "url": "https://trello.com/c/fUvVtvK5"
+    },
+    {
+      "key": "CORE-SEEK-01",
+      "id": "ari:cloud:trello::card/workspace/6a8f03e71844a6c1103692dc/6b0c9cc768fdae3d82b21353",
+      "url": "https://trello.com/c/ni8oBv73"
+    }
+  ],
+  "recording": {
+    "rootCause": "MediaRecorder onstop was installed only by explicit user Stop, so unsolicited final data could leave recording=true and inaccessible capture.",
+    "repair": "Owned handlers from Start; retain error/final Blob; await queued inactive stop; in-place feedback with previous-capture/no-data accuracy.",
+    "source": "prototype/mix-recording.js",
+    "feedback": "prototype/mix-recording-feedback.js",
+    "test": "prototype/mix-recording-interruption.test.mjs",
+    "executed": "RED false recording state -> GREEN error/final-data/new-capture, inactive-before-stop handling and UI feedback with controlled recorder/DOM endpoints. Two existing rapid Start/Stop cases also passed.",
+    "specification": "https://www.w3.org/TR/mediastream-recording/#dom-mediarecorder-start",
+    "native": "Prepared isolated external recorder.stop check; execution/delivery recorded separately. This does not induce genuine codec failure."
+  },
+  "seek": {
+    "rootCause": "Playing rendered loop seek paused/disposed the old voice before cold Worker preparation; rejection left silence.",
+    "repair": "Small prepareRenderedSeek helper retains old voice/clock until replacement commits, with track/voice/token rollback; endpoints retain established fallback.",
+    "source": "prototype/prepared-seek.js",
+    "test": "prototype/seek-preparation-ownership.test.mjs",
+    "executed": "Actual engine/KeylockRenderer with controlled generated Worker/graph: failed cold seek retains audio state/clock/loop; fresh seek succeeds; superseding Stop remains stopped/no stale rollback or restart.",
+    "limits": "No native cold-seek, actual DSP, musical quality or runtime gridTimeline acceptance. Not an established cause of generic Sync pops/stalls."
+  },
+  "review": {
+    "independent": true,
+    "corrections": [
+      "Do not claim a previous capture exists after first empty failure",
+      "Both seek endpoints fall through normal semantics, preserving reverse End behavior"
+    ],
+    "sessionTriage": "No confirmed new session/import/recovery defect; no tests run for clean triage."
+  },
+  "verification": {
+    "distinctFocusedSourceCases": 5,
+    "broadSuiteOrSoak": false,
+    "recorderCaseRepeatedOnlyAfterFeedbackImplementation": true,
+    "sourceSyntaxChecks": true
+  },
+  "modularity": {
+    "newRuntimeFilesLines": {
+      "prepared-seek.js": 18,
+      "mix-recording-feedback.js": 24
+    },
+    "recordingModuleLines": 41,
+    "nativeCheckLines": 53,
+    "testLines": [
+      44,
+      47
+    ],
+    "legacyDebt": "engine.js/panels.js remain tracked MOD-001; helpers keep new concerns out of legacy bodies."
+  },
+  "remaining": [
+    "Packaged/native delivery",
+    "Actual encoder fault and partial capture decoding/file integrity",
+    "Native cold seek and real-DSP handoff",
+    "Owner musical Sync/pop/visual/matched-volume listening",
+    "Hercules/independent headphones"
+  ],
+  "privateEvidence": [
+    "local-evidence/core156-recording/",
+    "local-evidence/core156-transport/",
+    "local-evidence/core156-session/"
+  ]
+}

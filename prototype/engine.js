@@ -1,3 +1,4 @@
+import {prepareRenderedSeek} from './prepared-seek.js';
 import { createEffect } from "./effects.js";
 import {createMixRecording} from './mix-recording.js';
 import { prepareExtendedEffects } from "./extended-effects.js";
@@ -705,6 +706,7 @@ export class AudioEngine {
   }
   async seek(d, p) {
     this.onManualPosition?.(d,{seek:true});
+    const prepared=prepareRenderedSeek(this,d,p);if(prepared)return await prepared;
     if(this.voices.get(d.index)?.gridTimeline){
       const was=d.playing||d.processing;this.pause(d,{preserveStemExit:true});
       d.position=Math.max(0,Math.min(d.track.duration,p));
