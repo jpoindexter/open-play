@@ -449,7 +449,7 @@ export class AudioEngine {
       d.position = playbackPosition(ack.position); d.anchorPosition = d.position; d.anchorTime = ack.when; d.playing = ack.playing;
     } finally {if (!committed) await adapter?.dispose();}
   }
-  async start(d, {positionAt, priorClock,handoff=null,preparedStems} = {}) {
+  async start(d, {positionAt, priorClock,handoff=null,preparedStems,isCurrent=()=>true} = {}) {
     if(d.track)this.validateLoop(d);
     this.onValidateTransport?.(d);
     this.cancelDeckScratchRequest(d);
@@ -490,7 +490,7 @@ export class AudioEngine {
     const current = () =>
       this.startTokens.get(d.index) === token &&
       d.track === track &&
-      !controller.signal.aborted;
+      !controller.signal.aborted && isCurrent();
     handoff?.watch(d.index,controller,()=>this.startTokens.get(d.index)===token&&d.track===track);
     try {
       await this.resume();
@@ -666,14 +666,14 @@ export class AudioEngine {
     if(!allowed)return false;
     d.rate=owner.previousRate;return true;
   }
-  async synchronize(d, {rate, positionAt, priorClock}) {
+  async synchronize(d, {rate, positionAt, priorClock,isCurrent}) {
     const owner=this.captureRateChange(d,rate),track=owner.track,previousPosition=d.position;
     this.rateOwners.set(d, owner);
     let scheduled = false, token, controller;
     d.rate = rate;
     try {
       owner.attempted=true;
-      const starting=this.start(d, {priorClock, positionAt: when => {const position = positionAt(when); scheduled = true; return position;}});
+      const starting=this.start(d, {priorClock,isCurrent, positionAt: when => {const position = positionAt(when); scheduled = true; return position;}});
       token=this.startTokens.get(d.index);controller=this.transforms.get(d.index);
       owner.started=token!==owner.token||controller!==owner.controller;
       if(owner.started){owner.token=token;owner.controller=controller;}else owner.pending=false;

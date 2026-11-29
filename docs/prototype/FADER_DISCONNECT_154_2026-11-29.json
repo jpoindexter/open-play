@@ -1,0 +1,140 @@
+{
+  "date": "2026-11-29",
+  "baselineCommit": "e0f8bf51cb9c935ba5732e4c8d9b7ffc1a237c15",
+  "defect": "A disconnected Fader Start can commit its delayed Keylock voice after waiting behind paused Smart Sync preparation; token sampled before the wait no longer matches the later engine start token.",
+  "before": {
+    "head": "e0f8bf5",
+    "case": "disconnect after queued SmartSync alignment schedules keylock start but before acknowledgement",
+    "proof": "actual FaderStart, DeckMIDIRouter, SmartSync, AudioEngine, createMIDI and extracted panels onState/app manual-position hook; controlled graph, clock and live adapter ACK; no PCM or physical device",
+    "queued": {
+      "playing": false,
+      "processing": false,
+      "ownerToken": 2,
+      "engineToken": 2,
+      "hasVoice": false,
+      "owners": 1
+    },
+    "beforeDisconnect": {
+      "playing": false,
+      "processing": true,
+      "ownerToken": 2,
+      "engineToken": 3,
+      "hasVoice": false,
+      "owners": 1
+    },
+    "afterDisconnect": {
+      "playing": false,
+      "processing": true,
+      "ownerToken": null,
+      "engineToken": 3,
+      "hasVoice": false,
+      "owners": 0
+    },
+    "afterAck": {
+      "playing": true,
+      "processing": false,
+      "ownerToken": null,
+      "engineToken": 3,
+      "hasVoice": true,
+      "owners": 0
+    },
+    "reproduced": true,
+    "events": [
+      "adapter start awaiting acknowledgement",
+      "actual panels onState disconnect dispatched",
+      "voice committed",
+      "Sync preparation superseded."
+    ],
+    "cleanup": {
+      "voices": 0,
+      "transforms": 0,
+      "owners": 0,
+      "playing": false,
+      "allAdaptersDisposed": true
+    }
+  },
+  "repair": "Keep existing caller ownership in AudioEngine.start preparation current predicate; AudioEngine.synchronize forwards it and SmartSync internal/external alignment supplies its owns guard. Existing token/controller checks remain; committed end/error callbacks retain voice ownership.",
+  "after": {
+    "baselineHead": "e0f8bf5",
+    "case": "disconnect after queued SmartSync alignment schedules keylock start but before acknowledgement",
+    "proof": "actual FaderStart, DeckMIDIRouter, SmartSync, AudioEngine, createMIDI and extracted panels onState/app manual-position hook; controlled graph, clock and live adapter ACK; no PCM or physical device",
+    "queued": {
+      "playing": false,
+      "processing": false,
+      "ownerToken": 2,
+      "engineToken": 2,
+      "hasVoice": false,
+      "owners": 1
+    },
+    "beforeDisconnect": {
+      "playing": false,
+      "processing": true,
+      "ownerToken": 2,
+      "engineToken": 3,
+      "hasVoice": false,
+      "owners": 1
+    },
+    "afterDisconnect": {
+      "playing": false,
+      "processing": true,
+      "ownerToken": null,
+      "engineToken": 3,
+      "hasVoice": false,
+      "owners": 0
+    },
+    "afterAck": {
+      "playing": false,
+      "processing": false,
+      "ownerToken": null,
+      "engineToken": 3,
+      "hasVoice": false,
+      "owners": 0
+    },
+    "cancelledWithoutVoice": true,
+    "events": [
+      "adapter start awaiting acknowledgement",
+      "actual panels onState disconnect dispatched",
+      "Sync preparation superseded."
+    ],
+    "cleanup": {
+      "voices": 0,
+      "transforms": 0,
+      "owners": 0,
+      "playing": false,
+      "allAdaptersDisposed": true
+    }
+  },
+  "checks": {
+    "newRegression": {
+      "beforePass": 0,
+      "beforeFail": 1,
+      "afterPass": 1,
+      "afterFail": 0,
+      "command": "node --test prototype/fader-disconnect.test.mjs"
+    },
+    "ordinaryAlignedFader": {
+      "pass": 1,
+      "fail": 0,
+      "command": "node --test --test-name-pattern='fader launch honors armed bar alignment' prototype/fader-start.test.mjs"
+    },
+    "broadSuite": false
+  },
+  "modularity": "Six existing-line substitutions in two legacy transport modules, no new runtime abstraction/dependency. New focused regression73lines; existing oversized engine/smart-sync remain legacy debt under MOD-001. Whole-app size compliance is not claimed.",
+  "preserved": [
+    "All UI controls/layouts/library waveform previews; no rendering/style edit",
+    "Outgoing voice/rate in the source regression",
+    "Original media/profiles/recordings/public152installer",
+    "Token/controller/track ownership and uncommitted adapter disposal"
+  ],
+  "limitations": [
+    "Controlled graph/clock/Web MIDI input and live adapter ACK; no PCM, actual full app UI or physical controller claim",
+    "Disconnect invalidates caller ownership; the controlled held ACK must settle before preparation cleanup completes. Immediate backend acknowledgement is not claimed.",
+    "Native delayed-ACK failure-path and owner listening remain open; unrelated generic Sync-pop/stall claims are not closed"
+  ],
+  "delivery": "Stage private154 from immutable pushed source; native availability and current launcher promotion recorded separately.",
+  "sourceSHA256": {
+    "prototype/engine.js": "44f97604f45293d4b56ef978a0bad603e0582dcf9ce7881692fce9792ab7900c",
+    "prototype/smart-sync.js": "a1b8447f1ca8150c318ff5c90dbd0163788a37f6c7afd99aa472148bdecf4de2",
+    "prototype/fader-disconnect.test.mjs": "e5033384c7ddf8fe8f00baab4173c0b898cc09300ff8491fd0f7d94be4843aa8"
+  }
+}

@@ -13,7 +13,7 @@ const sha=bytes=>createHash('sha256').update(bytes).digest('hex');
 const sourceCommit=git(['rev-parse','HEAD']).toString().trim();
 const get=file=>git(['show',`${sourceCommit}:${file}`]);
 const publicPreview=process.argv.includes('--public-preview');
-const version=publicPreview?'0.1.152':'0.1.153',name=publicPreview?'Open Play Preview':'Open Play Playback Test';
+const version=publicPreview?'0.1.152':'0.1.154',name=publicPreview?'Open Play Preview':'Open Play Playback Test';
 const port=publicPreview?18776:18775,bundle=publicPreview?'org.openplay.dj.preview':'org.openplay.dj.playback.localtest';
 const profile=publicPreview?'Open Play Preview':'Open Play Playback Test',partition=publicPreview?'persist:open-play-preview':'persist:open-play-playback-test';
 if(publicPreview){
@@ -87,6 +87,8 @@ This preview uses its own '${profile}' profile, '${partition}' session and port 
 
 Original source: MIT LICENSE. Included third-party materials retain their own terms; see LICENSE, NOTICE and prototype/vendor in this app's assets. No original user music is bundled; the four diagnostic WAVs are generated fixtures. This builder seals resources ad hoc; final release signing/notarization is a separate step.
 `:`# Core desktop test ${version}
+
+Controller disconnect during a Fader Start waiting for Sync can no longer commit its obsolete prepared voice. Smart Sync now forwards caller ownership through engine preparation, including the post-acknowledgement commit guard. The actual-module disconnect regression and one ordinary aligned-fader check are scoped software evidence; native failure-path, PCM, listening and physical controller acceptance remain separate. No controls/layouts/previews or audio algorithm changed.
 
 A zero Fader Start value now also cancels older queued ordinary Play/Autoplay requests before the idle return. The source regression uses the actual app callbacks, Smart Sync, engine and MIDI router with controlled readiness: the baseline starts after zero; the repair remains paused with no new voice/count/history. Physical controller and native changed-path acceptance remain separate.
 

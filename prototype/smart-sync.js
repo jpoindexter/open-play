@@ -95,7 +95,7 @@ export function createSmartSync({engine, state, externalLeader=()=>null}) {
     const timeline={track:ownTrack,bpm:rate*ownTrack.bpm,valid:owned,owns};
     alignmentTimelines.set(deck,timeline);
     try{
-      const pending=engine.synchronize(deck,{rate,priorClock,positionAt:when => {
+      const pending=engine.synchronize(deck,{rate,priorClock,isCurrent:owns,positionAt:when => {
         // Natural warp progression changes the local source rate, while the
         // nominal control rate and shared musical tempo remain unchanged.
         if (!valid() || Math.abs(primary.rate-primaryRate)>1e-7 || (syncBPM!==null&&Math.abs(syncBPM-timeline.bpm)>1e-7)) throw cancelled();
@@ -130,7 +130,7 @@ export function createSmartSync({engine, state, externalLeader=()=>null}) {
     const timeline={track,bpm:source.bpm,valid:owned,owns};
     alignmentTimelines.set(deck,timeline);
     try{
-      const pending=engine.synchronize(deck,{rate:externalRate(deck,source),priorClock,positionAt:when=>{
+      const pending=engine.synchronize(deck,{rate:externalRate(deck,source),priorClock,isCurrent:owns,positionAt:when=>{
         if(!valid())throw cancelled();
         return barLock?alignedBarPosition(track,priorClock(when),source.track,source.clock(when),loop):priorClock(when);
       }});
