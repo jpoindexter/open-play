@@ -13,7 +13,7 @@ const sha=bytes=>createHash('sha256').update(bytes).digest('hex');
 const sourceCommit=git(['rev-parse','HEAD']).toString().trim();
 const get=file=>git(['show',`${sourceCommit}:${file}`]);
 const publicPreview=process.argv.includes('--public-preview');
-const version=publicPreview?'0.1.152':'0.1.159',name=publicPreview?'Open Play Preview':'Open Play Playback Test';
+const version=publicPreview?'0.1.152':'0.1.160',name=publicPreview?'Open Play Preview':'Open Play Playback Test';
 const port=publicPreview?18776:18775,bundle=publicPreview?'org.openplay.dj.preview':'org.openplay.dj.playback.localtest';
 const profile=publicPreview?'Open Play Preview':'Open Play Playback Test',partition=publicPreview?'persist:open-play-preview':'persist:open-play-playback-test';
 if(publicPreview){
