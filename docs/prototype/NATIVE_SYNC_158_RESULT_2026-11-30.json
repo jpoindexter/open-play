@@ -1,0 +1,241 @@
+{
+  "date": "2026-11-30",
+  "candidate": "0.1.158",
+  "result": "executed-pass",
+  "criterion": "Actual native delayed-ACK path for explicit MASTER cancellation",
+  "scope": "Immutable158renderer in isolated official native Electron shell; actual DOM/settings/load/Play/MASTER/Sync handlers and real AudioContext/forward keylock. Only delivery of one completed REAL B adapter ACK is held. Not a naturally delayed worklet, original packaged-main, real-song, PCM/listening or musical-alignment claim.",
+  "sourceCommit": "4980eb5e09d5381ef449cb46a2946eb87d7cf409",
+  "asarSHA256": "65975e4d24f814e653239a984c5cfb6950c6071c837b9801100d1bac28af679a",
+  "before": [
+    {
+      "track": "demo-1",
+      "bpm": 126,
+      "rate": 1,
+      "position": 0.18736961451247192,
+      "playing": true,
+      "processing": false,
+      "sync": false,
+      "syncState": "off",
+      "syncRole": null,
+      "token": 3
+    },
+    {
+      "track": "demo-6",
+      "bpm": 120,
+      "rate": 1,
+      "position": 0,
+      "playing": true,
+      "processing": false,
+      "sync": false,
+      "syncState": "off",
+      "syncRole": null,
+      "token": 4
+    },
+    {
+      "track": "demo-5",
+      "bpm": 130,
+      "rate": 1,
+      "position": 0.042244897959183625,
+      "playing": true,
+      "processing": false,
+      "sync": false,
+      "syncState": "off",
+      "syncRole": null,
+      "token": 2
+    },
+    {
+      "track": "demo-2",
+      "bpm": 122,
+      "rate": 1,
+      "position": 0.01902494331065796,
+      "playing": true,
+      "processing": false,
+      "sync": false,
+      "syncState": "off",
+      "syncRole": null,
+      "token": 2
+    }
+  ],
+  "held": {
+    "method": "start",
+    "ack": {
+      "when": 3.9316326530612242,
+      "position": 0.6190476190476191,
+      "playing": true,
+      "rate": 1.05,
+      "keylock": true,
+      "semitones": 0,
+      "effectiveSemitones": 0,
+      "group": 1,
+      "origin": 0,
+      "latencyLead": 0.12,
+      "operationKind": "normal",
+      "minimumLeadSeconds": 0.12580498866213152,
+      "scheduleIssuedAt": 3.7616326530612243,
+      "scheduleAcknowledgedAt": 3.7616326530612243,
+      "transitionSeconds": 0,
+      "superseded": false
+    },
+    "receivedAt": 3.7616326530612243,
+    "observedAt": 3.7732426303854876,
+    "leadMs": 158.39002267573665,
+    "signalAborted": false,
+    "B": {
+      "track": "demo-6",
+      "bpm": 120,
+      "rate": 1.05,
+      "position": 0.14346938775510232,
+      "playing": true,
+      "processing": true,
+      "sync": false,
+      "syncState": "off",
+      "syncRole": null,
+      "token": 5
+    },
+    "BVoiceRetained": true,
+    "realNativeProcessorNodes": 1,
+    "retainedPCMBytes": 25401600
+  },
+  "immediateMasterChange": {
+    "clock": 3.7732426303854876,
+    "abortedBeforeAnotherSync": true,
+    "leadRemainingMs": 158.39002267573665
+  },
+  "afterOld": {
+    "B": {
+      "track": "demo-6",
+      "bpm": 120,
+      "rate": 1,
+      "position": 0.16959183673469402,
+      "playing": true,
+      "processing": false,
+      "sync": false,
+      "syncState": "off",
+      "syncRole": null,
+      "token": 5
+    },
+    "BVoiceRetained": true,
+    "staleAdapterDisposed": true,
+    "staleAdapterPCMBytes": 0,
+    "A": {
+      "track": "demo-1",
+      "bpm": 126,
+      "rate": 1,
+      "position": 0.45730158730158754,
+      "playing": true,
+      "processing": false,
+      "sync": true,
+      "syncState": "beat",
+      "syncRole": "primary",
+      "token": 3
+    },
+    "C": {
+      "track": "demo-5",
+      "bpm": 130,
+      "rate": 1,
+      "position": 0.31217687074829925,
+      "playing": true,
+      "processing": false,
+      "sync": false,
+      "syncState": "off",
+      "syncRole": null,
+      "token": 2
+    }
+  },
+  "fresh": {
+    "D": {
+      "track": "demo-2",
+      "bpm": 122,
+      "rate": 1.0655737704918034,
+      "position": 0.38522545673918884,
+      "playing": true,
+      "processing": false,
+      "sync": true,
+      "syncState": "beat",
+      "syncRole": "secondary",
+      "token": 3
+    },
+    "C": {
+      "track": "demo-5",
+      "bpm": 130,
+      "rate": 1,
+      "position": 0.36151927437641707,
+      "playing": true,
+      "processing": false,
+      "sync": true,
+      "syncState": "beat",
+      "syncRole": "primary",
+      "token": 2
+    },
+    "expectedRate": 1.0655737704918034,
+    "voiceReplaced": true,
+    "AUnchanged": true,
+    "BUnchanged": true,
+    "CVoiceRetained": true
+  },
+  "retention": {
+    "controlsObserved": 235,
+    "controlsRetained": 235,
+    "previewsObserved": 4,
+    "previewsRetained": 4
+  },
+  "cleanup": {
+    "allStopped": true,
+    "voices": 0,
+    "transforms": 0,
+    "retiringVoices": 0,
+    "physicalMuted": true,
+    "factoryRestored": true,
+    "heldCompletionReleased": true,
+    "staleDisposed": true,
+    "observedAdapterPCM": 0
+  },
+  "identity": {
+    "archiveStable": true,
+    "runtimeStable": true,
+    "webContentsMuted": true,
+    "hostErrors": []
+  },
+  "provider": {
+    "evidenceId": "ev_0f2d16034a449318b4246127c94b305552d61f52efb5e09b009926ae7bdd6bda",
+    "coverage": "partial_attach",
+    "cleanup": "terminated-owned-process",
+    "ownedPIDsAbsent": [
+      68675,
+      68676,
+      68677,
+      68682,
+      68710,
+      68711
+    ]
+  },
+  "mainSession": "Read-only before check:25tracks, A Mike Shannon Only Noodles at0s, B DJW!LD206s, master-10.1dB, bothstopped. No main actions or old-session restoration performed; current user state preserved.",
+  "independentReview": "Separate reviewer inspected complete raw report/full screenshot; narrow actual-native delayed-ACK criterion satisfied, within controlled-delay/generic-shell scope.",
+  "privateEvidence": "/Users/jasonpoindexter/Documents/GitHub/Open Play/local-evidence/native-sync-158-2026-11-30",
+  "reportSHA256": "b5ffc892fda70497d9084a73231ccce2274727c99f3d926d19d6ddcafa71a50a",
+  "screenshot": {
+    "file": "sync-final.png",
+    "bytes": 521106,
+    "sha256": "18eb2b0a08dfb1119d8aa76c02c3616f56909ad1060caf9c8cf8959dad2e4532",
+    "size": {
+      "width": 2880,
+      "height": 1834
+    }
+  },
+  "temporaryRuntimeCleanup": {
+    "removed": true,
+    "logicalBytes": 322471859,
+    "remainingPrivateEvidenceBytes": 8315988
+  },
+  "limitations": [
+    "Real native ACK unchanged; completion delivery deliberately held, not naturally delayed worklet",
+    "Synthetic DOM input in genericofficial44.9.0 shell, not physical keyboard or originalpackagedmain",
+    "Generated sources126/120/130/122, not original controlledsource126/120/140/120 or realtrack corpus",
+    "Observed PCMownership/disposal, not PCMsonic/pop or musical alignment acceptance",
+    "235observed controls and4ready previews retained, not all layouts/library acceptance",
+    "Postpause planned BPM image is not evidence of a playing BPM display bug",
+    "Former primary membership after a different master tempo is a source-level candidate, not a separately reproduced defect",
+    "Owner listening/visual/matched-volume acceptance and Hercules remain deferred"
+  ],
+  "fullMVPComplete": false
+}
