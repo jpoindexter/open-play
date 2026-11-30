@@ -1,0 +1,128 @@
+{
+  "date": "2026-11-30",
+  "candidate": "0.1.158",
+  "sourceCommit": "4980eb5e09d5381ef449cb46a2946eb87d7cf409",
+  "asarSHA256": "65975e4d24f814e653239a984c5cfb6950c6071c837b9801100d1bac28af679a",
+  "scope": "Exact158renderer in isolated official native Electron shell; real AudioContext/AudioBufferSource and actual key/pointer handlers with controlled synthetic DOM event timing. No physical keyboard overlap, PCM/listening, real-song, explicit-Play-latch or original packaged-main acceptance.",
+  "result": "executed-pass",
+  "criterion": "Changed overlapping-hold path in actual native UI; controlled synthetic DOM timing with real AudioContext",
+  "setup": {
+    "generatedTracks": 8,
+    "temporaryCue": 0,
+    "hotCue": 0.967741935483871,
+    "sibling": {
+      "track": "demo-1",
+      "position": 0,
+      "playing": false,
+      "voice": false
+    }
+  },
+  "admission": {
+    "playing": true,
+    "processing": false,
+    "queued": false,
+    "position": 0.042244897959183736,
+    "voice": true,
+    "token": 5,
+    "audioContext": "running",
+    "clock": 0.9287981859410431,
+    "slipOrigin": false,
+    "controlledKeyHeld": true,
+    "keyUpSent": false
+  },
+  "overlap": {
+    "playing": true,
+    "processing": false,
+    "queued": false,
+    "position": 0.967741935483871,
+    "voice": true,
+    "token": 7,
+    "audioContext": "running",
+    "clock": 0.9404081632653061,
+    "slipOrigin": false,
+    "controlledKeyHeld": true,
+    "controlledPointerHeld": true
+  },
+  "afterPointerRelease": {
+    "playing": false,
+    "processing": false,
+    "queued": false,
+    "position": 0.967741935483871,
+    "voice": false,
+    "token": 9,
+    "audioContext": "running",
+    "clock": 0.9404081632653061,
+    "slipOrigin": false
+  },
+  "afterKeyRelease": {
+    "playing": false,
+    "processing": false,
+    "queued": false,
+    "position": 0.967741935483871,
+    "voice": false,
+    "token": 9,
+    "audioContext": "running",
+    "clock": 1.2132426303854875,
+    "slipOrigin": false
+  },
+  "retention": {
+    "controlsObserved": 119,
+    "controlsRetained": 119,
+    "previewsObserved": 1,
+    "previewsRetained": 1
+  },
+  "cleanup": {
+    "allStopped": true,
+    "voices": 0,
+    "transforms": 0,
+    "retiringVoices": 0,
+    "physicalMuted": true
+  },
+  "provider": {
+    "evidenceId": "ev_114d7259f6ddcc1b87b2cfb790607f7dd9fc78b62de117ab9e4a87e3d17cc0d2",
+    "coverage": "partial_attach",
+    "cleanup": "terminated-owned-process",
+    "ownedPIDsAbsent": [
+      63199,
+      63212,
+      63213,
+      63216,
+      63242,
+      63243
+    ]
+  },
+  "identity": {
+    "archiveStable": true,
+    "runtimeStable": true,
+    "webContentsMuted": true,
+    "servedSourceCount": 181,
+    "hostErrors": []
+  },
+  "independentReview": "Actual report/full screenshot reviewed; narrow written native-UI criterion satisfied. Parent independently verified owned process absence.",
+  "temporaryRuntimeCleanup": {
+    "removed": true,
+    "logicalBytes": 322471859,
+    "retainedPrivateEvidenceBytes": 8280194
+  },
+  "privateEvidence": "local-evidence/native-ownership-158-2026-11-30",
+  "reportSHA256": "c0dd09a5e49486157fbe35551f3bcc0a82e065d8afba052bd2b8deb6d86ded40",
+  "screenshot": {
+    "file": "cue-final.png",
+    "bytes": 449196,
+    "sha256": "eddd1b75128c74d84432e499c0b5fbb409ed8fa7f52c7d6284a0cdbc4341a3b7",
+    "size": {
+      "width": 2880,
+      "height": 1834
+    }
+  },
+  "mainSession": "Untouched by controlled run; latest read-only native observation original25tracks/6.927and206.068/master-10.08/stopped/2Play2tempo6EQ2level/12AXpreviews",
+  "limitations": [
+    "Controlled synthetic DOM events, not physical-keyboard overlap",
+    "Official generic44.9.0 shell with original158renderer, not original packaged158main execution",
+    "Generated tracks, not real-track or PCM/listening proof",
+    "One already-ready library preview retained; remaining previews still initializing, not full library preview acceptance",
+    "No explicit Play-latch or native Smart MASTER delayed-ACK acceptance",
+    "Owner musical Sync/pop/visual/matched-volume and Hercules remain open"
+  ],
+  "fullMVPComplete": false
+}

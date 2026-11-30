@@ -1,0 +1,86 @@
+{
+  "date": "2026-11-30",
+  "version": "0.1.158",
+  "sourceCommit": "4980eb5e09d5381ef449cb46a2946eb87d7cf409",
+  "asarSHA256": "65975e4d24f814e653239a984c5cfb6950c6071c837b9801100d1bac28af679a",
+  "card": "https://trello.com/c/RuHMWrbF",
+  "outcome": "Native overlapping input NOT ADMITTED; acceptance remains open.",
+  "setup": {
+    "exactPackagedMain": true,
+    "isolatedWindow": "Checks \u2192 Core transport ownership",
+    "profile": "Existing volatile/device-denied check partition, separate from normal main",
+    "generatedLibraryTracks": 8,
+    "hotCueASetAtSeconds": 0,
+    "channelLevelsBeforeAttempt": [
+      0,
+      0
+    ],
+    "headphoneCueBeforeAttempt": [
+      false,
+      false
+    ],
+    "muteMethod": "Actual fader focus + Home; AX reports0/Muted on both channels. No claim engine physical-mute flag or WebContents mute was set.",
+    "systemAudioSettingsChanged": false,
+    "initialAXSetValueDidNotChangeFader": true,
+    "actualFaderHomeKeyReadback": "Both original ranges report0/Muted; headphone cue toggles0"
+  },
+  "attempt": {
+    "startedAtUTC": "2026-11-30T16:36:36.733Z",
+    "finishedAtUTC": "2026-11-30T16:36:43.710Z",
+    "key": "I",
+    "requestedHoldMs": 6000,
+    "observationWhileHoldRequested": {
+      "keyAlreadyReleased": true,
+      "deck1Position": 0
+    },
+    "hotCueOverlapClickExecuted": false,
+    "admissionReason": "Native input API completed the held key before AX observation; advancing audition under an active hold was not observed. Therefore no overlapping Cue result can be graded.",
+    "noProductFailureInferred": true
+  },
+  "cleanup": {
+    "allObservedDeckPositions": [
+      0,
+      0
+    ],
+    "isolatedChannelLevels": [
+      0,
+      0
+    ],
+    "isolatedMasterMeter": "-infinity",
+    "commandWDidNotClose": true,
+    "windowMenuHasNoCloseAction": true,
+    "normalQuitMenuExecuted": true,
+    "processAbsenceVerified": true,
+    "explicitSame158MainReopen": true,
+    "mainRestored": {
+      "tracks": 25,
+      "positionsSeconds": [
+        6.927,
+        206.068
+      ],
+      "masterDb": -10.08,
+      "levels": [
+        0.8,
+        0.8
+      ],
+      "playButtons": 2,
+      "tempoFaders": 2,
+      "EQControls": 6,
+      "materializedAXPreviews": 12,
+      "masterMeter": "-infinity",
+      "stopped": true
+    },
+    "normalMainPlaybackControlsUsed": false
+  },
+  "preservation": {
+    "archiveHashRecheckedUnchanged": true,
+    "appSourceEdited": false,
+    "newBuildOrRuntimeExtraction": false,
+    "broadSuiteOrOldMixingReplay": false,
+    "originalMusicProfilesRecordingsRecoveriesNotRemoved": true
+  },
+  "evidence": "CUA native AX, complete-window screenshot and action/result transcript in this chat; no PCM or recording retained.",
+  "next": "Do not repeat serialized concurrent-key attempt. Prepare one reviewed isolated native diagnostic using unchanged158renderer and actual production handlers with controlled event timing, physical graph/WebContents mute before playback; distinguish synthetic DOM input from physical native keyboard.",
+  "fullMVPComplete": false,
+  "independentReview": "Separate reviewer found no false pass: overlap not admitted, mute limited to channel/PFL AX, restored visible state not full-profile byte equality. No reviewer tests or native actions."
+}
