@@ -54,11 +54,13 @@ export function createCueHolds({
     }
     engine.init();
     const target = hot === null ? d.cue : d.track.cues[hot].position;
+    const previous = owners.get(d);
+    const audition = previous && current(previous) && !previous.released && !previous.stemSlip && !selectedStem(d);
     const h = {
       d,
       track: d.track,
       target,
-      wasPlaying: d.playing,
+      wasPlaying: audition ? previous.wasPlaying || previous.latched : d.playing,
       released: false,
       latched: false,
       stemSlip: selectedStem(d),
@@ -80,7 +82,7 @@ export function createCueHolds({
       return;
     }
     if (hot !== null) {
-      engine.beginSlip(d, "cue");
+      if (h.wasPlaying) engine.beginSlip(d, "cue");
       record(d, { kind: "cue", cue: hot, position: target });
     }
     try {

@@ -13,7 +13,7 @@ const sha=bytes=>createHash('sha256').update(bytes).digest('hex');
 const sourceCommit=git(['rev-parse','HEAD']).toString().trim();
 const get=file=>git(['show',`${sourceCommit}:${file}`]);
 const publicPreview=process.argv.includes('--public-preview');
-const version=publicPreview?'0.1.152':'0.1.157',name=publicPreview?'Open Play Preview':'Open Play Playback Test';
+const version=publicPreview?'0.1.152':'0.1.158',name=publicPreview?'Open Play Preview':'Open Play Playback Test';
 const port=publicPreview?18776:18775,bundle=publicPreview?'org.openplay.dj.preview':'org.openplay.dj.playback.localtest';
 const profile=publicPreview?'Open Play Preview':'Open Play Playback Test',partition=publicPreview?'persist:open-play-preview':'persist:open-play-playback-test';
 if(publicPreview){
@@ -87,6 +87,8 @@ This preview uses its own '${profile}' profile, '${partition}' session and port 
 
 Original source: MIT LICENSE. Included third-party materials retain their own terms; see LICENSE, NOTICE and prototype/vendor in this app's assets. No original user music is bundled; the four diagnostic WAVs are generated fixtures. This builder seals resources ad hoc; final release signing/notarization is a separate step.
 `:`# Core desktop test ${version}
+
+Overlapping Cue auditions retain their original paused/running intent, and selecting a newer Smart Sync master cancels still-owned preparation against the old master. These are controlled ownership repairs; listening and native delayed-failure acceptance remain separate.
 
 Beat Jump, Hold Roll and Edit grid controls retain their intrinsic target widths inside the deck tools rail, rather than inheriting a zero flex basis from their former loop row. Existing handlers, focus scrolling, waveform previews and layouts remain.
 

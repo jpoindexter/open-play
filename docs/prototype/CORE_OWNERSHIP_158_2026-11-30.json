@@ -1,0 +1,103 @@
+{
+  "date": "2026-11-30",
+  "baseline": "6ca75b1c926b90dce529dc35896b56ffcbcf8aa5",
+  "candidate": "0.1.158",
+  "scope": "Two reproduced core ownership repairs while owner listening is deferred. No app playback or system unmute during these controlled source checks.",
+  "cue": {
+    "card": "https://trello.com/c/RuHMWrbF",
+    "source": "prototype/holds.js",
+    "test": "prototype/cue-overlap-ownership.test.mjs",
+    "baseline": "Actual Cue+AudioEngine controlled graph/clock: paused temporary Cue then hot cue, all released still playing with live voice; baseline.json saved.",
+    "repair": "Current unreleased same-track ordinary hold transfers paused/running intent and prior Play latch. Paused overlapping auditions do not begin Slip. Stale/released/Stem Slip owners excluded.",
+    "executed": "One focused regression, five sequences: temporary-first, both hot-cue release orders, earlier explicit Play latch, already-playing. Released paused auditions return to latest cue with no voice/Slip origin; intentional running remains.",
+    "review": "Independent source review approved transfer/exclusions; final focused case moved explicit Play latch between presses to execute inherited intent.",
+    "privateEvidence": "local-evidence/core158-cue-overlap/",
+    "limits": "Controlled graph/clock, no native overlapping input, PCM, musical or controller proof.",
+    "sourceSHA256": "d7638e7f6f99bd47e30131d6c2c7e322192ff2fd063407860e2e232452892305",
+    "executedCases": [
+      {
+        "mode": "temporary-first",
+        "playing": false,
+        "voice": false,
+        "position": 12,
+        "slipOrigin": false
+      },
+      {
+        "mode": "older-release-first",
+        "playing": false,
+        "voice": false,
+        "position": 12,
+        "slipOrigin": false
+      },
+      {
+        "mode": "newer-release-first",
+        "playing": false,
+        "voice": false,
+        "position": 12,
+        "slipOrigin": false
+      },
+      {
+        "mode": "explicit-play-latch",
+        "playing": true,
+        "voice": true,
+        "position": 8,
+        "slipOrigin": false
+      },
+      {
+        "mode": "already-playing",
+        "playing": true,
+        "voice": true,
+        "position": 2,
+        "slipOrigin": false
+      }
+    ]
+  },
+  "sync": {
+    "card": "https://trello.com/c/52JFDsto",
+    "source": "prototype/smart-sync.js",
+    "test": "prototype/sync-master-ownership.test.mjs",
+    "baseline": "Actual extracted deckAction+SyncMaster+SmartSync+AudioEngine: held old-master ACK fulfilled after C140 master/new D match; saved RED.",
+    "repair": "Explicit MASTER (including return to automatic master) immediately cancels current owned pending alignments before changing selection. Programmatic master activation cancels other pending alignments when role/identity/BPM changes; unchanged internal master preserves pending followers.",
+    "executed": "Same composed focused actual-controller case now asserts abort immediately after MASTER alone, before next Sync; obsolete ACK rejects/disposes without replacing B voice/rate or A/C. Fresh D140 match succeeds; unchanged internal master preserves follower.",
+    "review": "Separate reviewer verified immediate MASTER-alone cancellation before selection, exported helper ownership filter, same internal-master preservation, matching RED/GREEN/current hashes; no blocker. No new tests/UI executed by reviewer.",
+    "privateEvidence": "local-evidence/core158-sync-master/",
+    "limits": "Controlled graph/clock/live ACK endpoints; no real DSP/PCM/native scheduling, sound or pop-free proof.",
+    "files": [
+      "prototype/smart-sync.js",
+      "prototype/app.js"
+    ],
+    "sourceSHA256": {
+      "prototype/smart-sync.js": "ea85d6a6b6b29f68ecda707466eb68622ac6b5bff059d568eaa13adae1652f03",
+      "prototype/app.js": "700beb2cdba40b9586f8836f1ee8a353b57d1cfd0c83f358e43b0c447a5163bf"
+    }
+  },
+  "verification": {
+    "newFocusedCases": 2,
+    "sourceCasesRepeatedOnlyForReviewCorrections": true,
+    "broadSuiteOrSoak": false,
+    "priorAcceptedMixingCasesRerun": false
+  },
+  "modularity": {
+    "holdsLines": 138,
+    "cueRegressionLines": 40,
+    "syncAddedRuntimeLines": 2,
+    "syncRegressionLines": 57,
+    "legacySmartSyncLines": 330,
+    "legacyDebt": "Existing oversized module tracked separately; no broad refactor during ownership repair.",
+    "legacyAppWiringLinesAdded": 1
+  },
+  "preservation": {
+    "controlsLayoutsAndWaveformCodeUnchanged": true,
+    "musicProfilesRecordingsRecoveriesUntouched": true,
+    "public152Untouched": true
+  },
+  "remaining": [
+    "Immutable158 package inspection",
+    "Safe stopped native delivery when desktop available",
+    "Actual native overlapping Cue and delayed Smart Sync ACK paths",
+    "Owner-authorized musical Sync/pop/visual/matched-volume acceptance",
+    "Hercules deferred"
+  ],
+  "fullMVPComplete": false,
+  "reviewCorrection": "Do not equate choosing MASTER+later Sync with MASTER-alone cancellation; reproduced and repaired the immediate choice before packaging."
+}

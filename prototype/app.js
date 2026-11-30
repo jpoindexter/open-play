@@ -996,6 +996,7 @@ async function deckAction(action, index, el, event = {}) {
     }
   } else if (action === "syncMaster") {
     for(const other of state.decks)cancelSimpleSync(engine,other);
+    state.decks.forEach(smartSync.cancelPendingAlignment);
     syncMaster.select(event.shiftKey?null:d);
     return; // The clock updates indicators without replacing the focused button.
   } else if (["tempoDown","tempoUp","tempoReset"].includes(action)) {

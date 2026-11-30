@@ -208,6 +208,8 @@ export function createSmartSync({engine, state, externalLeader=()=>null}) {
     requireGrid(deck.track);
     const bpm=engaged(deck)&&syncBPM?syncBPM:gridBPM(deck.track,engine.position(deck))*engine.audibleRate(deck);
     if(!Number.isFinite(bpm)||bpm<=0)throw new Error('Set a valid master BPM before using Sync.');
+    if(!engaged(deck)||deck.syncRole!=='primary'||syncBPM!==bpm)
+      for(const other of state.decks)if(other!==deck)cancelAlignment(other);
     revise(deck);
     setTempo(bpm);
     for(const other of state.decks)if(other!==deck&&other.syncRole==='primary')other.syncRole='secondary';
@@ -320,7 +322,7 @@ export function createSmartSync({engine, state, externalLeader=()=>null}) {
       }
     }
   }
-  return {press,setMaster,start,played,paused,manipulated,disengage,loaded,reconcile,engaged,timeline,tempo,captureGrid,edited,validate,
+  return {press,setMaster,start,played,paused,manipulated,disengage,loaded,reconcile,engaged,timeline,tempo,captureGrid,edited,validate,cancelPendingAlignment:cancelAlignment,
     pending:deck=>pendingPresses.has(deck),
     captureTempo:()=>syncBPM,captureTempoOwner:()=>tempoOwner,
     restoreTempo:(bpm,owner)=>{if(owner!==undefined&&owner!==tempoOwner)return false;setTempo(bpm);return true;},
