@@ -1,0 +1,253 @@
+{
+  "date": "2026-11-30",
+  "baselineVersion": "0.1.156",
+  "baselineSource": "50a27c0825f5d9fb702b0c9fcae6c412159e6898",
+  "baselineASARSHA256": "7dc3d781dae1df23a5949ac4369dbd6cd1e1e78b81812160f733238c549a9db2",
+  "candidate": "0.1.157",
+  "card": "https://trello.com/c/J58gl9lK",
+  "rootCause": "Legacy .loop-line > * flex:1 leaves zero flex-basis; flattening nav/footer into deck rail and setting grow/shrink0 preserved that0basis, collapsing BeatJump targets.",
+  "repair": "Existing deck-tools component rule uses flex:0 0 auto. Intrinsic content width plus existing semantic padding; no new tokens/dimensions, no event/control/waveform removal.",
+  "candidateStylesheetSHA256": "4a733b6dfead4db0625b88bebeb23bce25a24c855f6072af50ee262d9a12ece4",
+  "nativeBoundary": {
+    "runtime": "Official generic Electron44.9.0 native shell, not original packaged main",
+    "red": "Unchanged156ASAR renderer/assets",
+    "green": "Only exact frozen candidate components/deck-tools.css served at its original URL and import order; all other assets from156ASAR",
+    "profile": "Fresh owned profile and unique nonpersistent partition/device denial; normal main profile not referenced by host. Not independent whole-profile byte-equality monitoring.",
+    "reload": "Same isolated window/profile reload; node identity compared only within each phase.",
+    "archiveStable": true,
+    "runtimeStable": true,
+    "webContentsMuted": true
+  },
+  "focusedCheck": {
+    "red": {
+      "targets": 8,
+      "allButtonWidths": [
+        8
+      ],
+      "labelWidths": [
+        18.34375,
+        36.6796875,
+        36.6875
+      ],
+      "basis": "0%",
+      "labelOverflow": true
+    },
+    "green": {
+      "targets": 8,
+      "buttonWidths": [
+        26.34375,
+        44.6796875,
+        44.6875
+      ],
+      "basis": "auto",
+      "labelOverflow": false,
+      "focusAndRailClipAllPass": true
+    },
+    "phases": [
+      {
+        "phase": "red",
+        "controls": {
+          "observed": 109,
+          "retained": 109
+        },
+        "previews": {
+          "observed": 1,
+          "retained": 1
+        },
+        "targetsRetained": true,
+        "allStopped": true,
+        "physicalMuted": true
+      },
+      {
+        "phase": "green",
+        "controls": {
+          "observed": 109,
+          "retained": 109
+        },
+        "previews": {
+          "observed": 1,
+          "retained": 1
+        },
+        "targetsRetained": true,
+        "allStopped": true,
+        "physicalMuted": true
+      }
+    ]
+  },
+  "baselineLayoutCatalog": [
+    {
+      "name": "2-horizontal",
+      "viewport": {
+        "width": 1440,
+        "height": 917,
+        "dpr": 2
+      },
+      "decks": 2,
+      "tempo": 2,
+      "EQ": 6,
+      "levels": 2,
+      "overviews": 2,
+      "materializedPreviews": 5,
+      "detailRect": {
+        "x": 4,
+        "y": 44,
+        "width": 1432,
+        "height": 132,
+        "visible": true,
+        "label": "",
+        "canvas": {
+          "width": 2864,
+          "height": 264
+        }
+      },
+      "nativeCapture": {
+        "file": "2-horizontal.png",
+        "bytes": 461408,
+        "sha256": "15eebc475c6a5446c7237af1f2c48275e2a93509c701d7895bcf12c1b2f933d2",
+        "size": {
+          "width": 2880,
+          "height": 1834
+        }
+      }
+    },
+    {
+      "name": "2-vertical",
+      "viewport": {
+        "width": 1440,
+        "height": 917,
+        "dpr": 2
+      },
+      "decks": 2,
+      "tempo": 2,
+      "EQ": 6,
+      "levels": 2,
+      "overviews": 2,
+      "materializedPreviews": 5,
+      "detailRect": {
+        "x": 616,
+        "y": 64,
+        "width": 208,
+        "height": 156,
+        "visible": true,
+        "label": "",
+        "canvas": {
+          "width": 416,
+          "height": 312
+        }
+      },
+      "nativeCapture": {
+        "file": "2-vertical.png",
+        "bytes": 444195,
+        "sha256": "e41a62a68ae4fe0a3ed683b734c5b66c14c0cdce93efbbc3548d321cdf66eca2",
+        "size": {
+          "width": 2880,
+          "height": 1834
+        }
+      }
+    },
+    {
+      "name": "4-horizontal",
+      "viewport": {
+        "width": 1440,
+        "height": 917,
+        "dpr": 2
+      },
+      "decks": 4,
+      "tempo": 4,
+      "EQ": 12,
+      "levels": 4,
+      "overviews": 4,
+      "materializedPreviews": 6,
+      "detailRect": {
+        "x": 4,
+        "y": 44,
+        "width": 1432,
+        "height": 168,
+        "visible": true,
+        "label": "",
+        "canvas": {
+          "width": 2864,
+          "height": 336
+        }
+      },
+      "nativeCapture": {
+        "file": "4-horizontal.png",
+        "bytes": 487165,
+        "sha256": "3d5be2c928fbf5898486f81793cf58b3f22806e6ff78eb3a85bb73bab1dd622d",
+        "size": {
+          "width": 2880,
+          "height": 1834
+        }
+      }
+    },
+    {
+      "name": "4-vertical",
+      "viewport": {
+        "width": 1440,
+        "height": 917,
+        "dpr": 2
+      },
+      "decks": 4,
+      "tempo": 4,
+      "EQ": 12,
+      "levels": 4,
+      "overviews": 4,
+      "materializedPreviews": 6,
+      "detailRect": {
+        "x": 600,
+        "y": 64,
+        "width": 240,
+        "height": 156,
+        "visible": true,
+        "label": "",
+        "canvas": {
+          "width": 480,
+          "height": 312
+        }
+      },
+      "nativeCapture": {
+        "file": "4-vertical.png",
+        "bytes": 554805,
+        "sha256": "5f00618785ddb566b343a6411016e82e9fa3aa80d787a2396de057d6696219e6",
+        "size": {
+          "width": 2880,
+          "height": 1834
+        }
+      }
+    }
+  ],
+  "executionScope": {
+    "layoutWalkthroughs": 1,
+    "focusedAffectedViewBeforeAfter": 1,
+    "broadSuiteOrSoak": false,
+    "oldSourceOrPackageChecksRerun": false,
+    "noNewRuntimeDownload": true,
+    "temporaryCachedRuntimeExtraction": true,
+    "providerOwnedProcessesTerminated": true,
+    "listedProviderPIDsVerifiedAbsent": true,
+    "temporaryRuntimeCleanup": {
+      "logicalBytesRemoved": 322471859,
+      "files": 260,
+      "providerProcessesAbsent": true,
+      "openFilesAbsent": true,
+      "cachedArchiveAndEvidenceRetained": true
+    }
+  },
+  "review": {
+    "independentBaselineAndSourceReview": true,
+    "sourceFixReview": "Descendant rule resets nested buttons; scope remains rekordbox/orientation only; tokens/handlers unchanged.",
+    "nativeFinalReview": "Independent reviewer verified eight measured label/target fits, focus clip, same-phase109/1 retention, PNG hashes and one-only changed served route; no blocker in stopped2h scope. Parent also inspected red/green complete captures."
+  },
+  "setupFailures": [
+    "Earlier provider invocation rejected missing old disposable runtime before launch; preserved provider-result.json. Verified cached official archive extracted temporarily instead.",
+    "First local SHA lookup omitted standard checksum filename asterisk; corrected parser before extraction. Not product failures."
+  ],
+  "remaining": [
+    "Immutable157package inspection and safe main native delivery",
+    "Owner readability and musical Sync/pop/visual/matched-volume acceptance",
+    "Original packaged-main execution of the deliberate before/after geometry fault was not performed",
+    "Real-track musical/animation/performance/physical-controller behavior not established by stopped generated snapshots"
+  ],
+  "privateEvidence": "local-evidence/native-layout-156-2026-11-30/",
+  "fullGoalComplete": false
+}
