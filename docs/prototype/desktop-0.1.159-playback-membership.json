@@ -1,0 +1,78 @@
+{
+  "version": "0.1.159",
+  "archiveSHA256": "d367d12f8c7f5217c93b1964e6ded46e205ed24556504030ad6809d88ade45c6",
+  "sourceCommit": "79936c7e265fd033a4f0f0619f8a40d6b9e53b9c",
+  "checks": [
+    {
+      "name": "Declared package identity matches the selected isolated channel",
+      "passed": true,
+      "evidence": {
+        "publicPreview": false,
+        "name": "Open Play Playback Test",
+        "bundle": "org.openplay.dj.playback.localtest",
+        "profile": "Open Play Playback Test",
+        "partition": "persist:open-play-playback-test",
+        "port": 18775,
+        "packageName": "open-play-playback-local-test"
+      }
+    },
+    {
+      "name": "Archive and all declared prototype module bytes match immutable source",
+      "passed": true,
+      "evidence": {
+        "runtimePrototypeFiles": 713,
+        "omittedDevelopmentFiles": [
+          "prototype/ui/package-lock.json"
+        ],
+        "declaredModules": 147,
+        "rootNotices": [
+          "LICENSE",
+          "NOTICE"
+        ]
+      }
+    },
+    {
+      "name": "Staged host/helper bytes and sanitized package identity match receipt",
+      "passed": true,
+      "evidence": {
+        "stagedFiles": 16,
+        "version": "0.1.159"
+      }
+    },
+    {
+      "name": "Only four generated diagnostic WAVs match independently referenced hashes",
+      "passed": true,
+      "evidence": {
+        "generatedWAVs": 4,
+        "noNativeReferenceLibrary": true
+      }
+    },
+    {
+      "name": "Archive excludes raw evidence, user profiles, Git and credentials",
+      "passed": true,
+      "evidence": {
+        "files": 4037
+      }
+    },
+    {
+      "name": "Packaged main profile/permissions and isolated check session remain distinct",
+      "passed": true,
+      "evidence": {
+        "mainPartition": "persist:open-play-playback-test",
+        "diagnosticPartitionPersistent": false,
+        "uniqueDiagnosticSessions": true,
+        "devicePermissionsDenied": true,
+        "sandboxRetained": true,
+        "relativeCheckVerified": true,
+        "guiTempoCheckVerified": true,
+        "simpleControllerCheckVerified": true,
+        "menuBarVerified": true
+      }
+    }
+  ],
+  "scope": "Actual ASAR bytes and controlled packaged host/check-window callbacks, not native UI/audio/device acceptance.",
+  "fullParityVerified": false,
+  "passed": 6,
+  "failed": 0,
+  "completed": true
+}
