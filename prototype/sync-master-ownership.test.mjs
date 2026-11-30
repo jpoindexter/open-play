@@ -6,6 +6,7 @@ import {AudioEngine} from './engine.js';
 import {createSmartSync} from './smart-sync.js';
 import {createSyncMaster} from './sync-master.js';
 import {cancelSimpleSync} from './sync.js';
+import {currentDeckBPM} from './deck-tempo.js';
 
 // Actual app controller/Smart Sync/engine; controlled graph, clock and live ACKs.
 // This does not measure PCM, native input, musical alignment or audible pops.
@@ -51,8 +52,14 @@ test('a newer Smart master choice revokes an older held alignment without losing
  assert.equal(syncMaster.master(),decks[2]);assert.equal(smartSync.captureTempo(),140);assert.equal(decks[2].syncRole,'primary');
  assert.equal(engine.voices.get(2),originals[2]);assert.equal(decks[2].rate,1);
  assert.equal(engine.voices.get(0),originals[0]);assert.equal(decks[0].rate,1);
+ assert.equal(decks[0].playing,true);assert.equal(currentDeckBPM(decks[0],engine,{smartSync:true,targetBPM:smartSync.captureTempo()}),126);
+ assert.equal(decks[0].sync,false,'Unmatched outgoing audio must leave the new Sync group');
+ assert.equal(decks[0].syncState,'relative');assert.equal(decks[0].syncRole,null);
  assert.equal(decks[3].rate,140/120);assert.equal(decks[3].syncState,'beat');assert.equal(decks[3].syncRole,'secondary');
  assert.equal(engine.voices.get(3).liveKeylock,adapters[1]);assert.equal(adapters[1].disposed,false);
  assert.deepEqual(routed,[3]);assert.deepEqual(retired,[{index:3,voice:originals[3]}]);
  assert.equal(decks.every(d=>!d.processing),true);assert.equal(engine.transforms.size,0);
+ smartSync.setMaster(decks[3]);
+ assert.equal(decks[2].sync,true);assert.equal(decks[2].syncState,'beat');assert.equal(decks[2].syncRole,'secondary');
+ assert.equal(decks[3].sync,true);assert.equal(decks[3].syncRole,'primary');assert.equal(smartSync.captureTempo(),140);
 });

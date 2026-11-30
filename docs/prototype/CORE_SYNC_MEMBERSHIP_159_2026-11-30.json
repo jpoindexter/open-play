@@ -1,0 +1,100 @@
+{
+  "date": "2026-11-30",
+  "card": "https://trello.com/c/SvRYkVZ0",
+  "baseCommit": "a885588a4d6055a4327eea8096941e4d263a0cae",
+  "baseline": {
+    "executed": true,
+    "scope": "One actual production controller/Smart Sync/AudioEngine case; controlled graph/clock/keylock adapter only; no PCM/native/UI or listening proof.",
+    "groupBPM": 130,
+    "formerMaster": {
+      "index": 0,
+      "playing": true,
+      "rate": 1,
+      "audibleRate": 1,
+      "audibleBPM": 126,
+      "sync": true,
+      "syncState": "beat",
+      "role": "secondary",
+      "position": 4,
+      "originalVoice": true,
+      "liveVoice": false,
+      "plannedTimeline": null
+    },
+    "cleanup": {
+      "stopped": true,
+      "voices": 0,
+      "transforms": 0
+    },
+    "privateEvidence": "local-evidence/core-sync-membership-158"
+  },
+  "rootCause": "Activating an unengaged Smart master published a new shared BPM but kept unmatched former members engaged with BEAT status.",
+  "change": "Snapshot prior engaged members only for a previously unengaged master, publish new primary, then use existing disengage to retain their audio/rates in relative state. Already engaged switches retain their group.",
+  "modularity": {
+    "gridHelpers": "prototype/smart-sync-grid.js",
+    "publicExportsPreserved": [
+      "hasBeatgrid",
+      "beatPosition",
+      "alignedBarPosition"
+    ],
+    "originalGridHelperBodiesUnchanged": true,
+    "matchingRateMathUnchanged": true,
+    "sizes": [
+      {
+        "file": "prototype/smart-sync.js",
+        "rawLines": 299,
+        "sha256": "e0025c94b14d7cd07bdece1ff8b64f717fceb631177c1e1073ae437c9eea4b1b"
+      },
+      {
+        "file": "prototype/smart-sync-grid.js",
+        "rawLines": 39,
+        "sha256": "01d153ef4106c664c3331bfcf9c971b33628a95a6212a81d54ec4816bbe55a14"
+      },
+      {
+        "file": "prototype/sync-master-ownership.test.mjs",
+        "rawLines": 65,
+        "sha256": "29c85a9d37a89c06f0c56fabf51436b8066af1a5ea7d2492a9281ac6969d53b5"
+      }
+    ]
+  },
+  "focusedRegression": {
+    "red": "red.txt: Unmatched outgoing audio must leave the new Sync group (true != false)",
+    "finalGreen": "final-green.txt:1 composed actual-controller/engine test passes after final extraction",
+    "covers": [
+      "pending old ACK cancelled before further Sync",
+      "old adapter disposed and prior B voice/rate retained",
+      "new incoming match usable",
+      "outgoing A playing126/originalvoice/rate retained with relative membership",
+      "same-master pending follower preserved",
+      "already engaged new master preserves members"
+    ],
+    "scope": "Controlled graph/clock/live ACKs; not native/PCM/music/listening proof"
+  },
+  "independentReview": "Separate source review found no blockers; reviewed membership timing, role reconciliation, rate/voice ownership, cancellation, exports and helper equivalence. Final targeted regression executed after final helper move.",
+  "preservation": "No control/layout/waveform/engine/DSP changes; original music/profiles/recordings untouched.",
+  "inactive157Cleanup": {
+    "target": "/Users/jasonpoindexter/Documents/GitHub/Open Play/local-evidence/desktop-builds/0.1.157",
+    "logicalBytes": 613519774,
+    "regularFiles": 269,
+    "asarSHA256": "47aa1fd1c3cfcdb747a9a470ecb385e6874f54b51edb97032f83e20ead72687a",
+    "sourceCommit": "2e58c2c6cecab100b81bec541f73e6c03e22e44c",
+    "sourcePushedToMain": true,
+    "openFiles": false,
+    "preserve": [
+      "current158 package and launcher",
+      "alloriginalmusic/normalprofiles/recordings/recovery",
+      "closedpre158backup",
+      "signedpublic152",
+      "allprivateevidence"
+    ],
+    "reason": "Retire inactive157 generated rollback before one159 candidate; keep158 rollback",
+    "namedStarter": {
+      "path": "/Users/jasonpoindexter/Documents/GitHub/Open Play/Start Open Play Playback Test 0.1.157.command",
+      "bytes": 190,
+      "sha256": "0d33fbaec0875835edd2587c9638a9b02439eedff2585755539ca7f471a649c2",
+      "unchangedTrackedSourceRecoverableFromGit": true
+    },
+    "removed": true
+  },
+  "next": "One immutable159 package/host inspection and one muted affected native membership path; owner acceptance remains separate.",
+  "fullMVPComplete": false
+}

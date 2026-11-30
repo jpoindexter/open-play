@@ -1,40 +1,10 @@
 // Independent Smart Sync using a source-time piecewise beatgrid.
 import {createBeatgrid,gridBPM} from './beatgrid.js';
+import {hasBeatgrid,beatPosition,requireGrid,loopBounds,barCompatible,alignedBarPosition,matchedRate} from './smart-sync-grid.js';
+export {hasBeatgrid,beatPosition,alignedBarPosition};
 const engagedStates = new Set(['armed', 'beat', 'tempo']);
-const modulo = (value, divisor) => ((value % divisor) + divisor) % divisor;
 const cancelled = () => new DOMException('Sync preparation superseded.', 'AbortError');
-export const hasBeatgrid = track => !!track && Number.isFinite(track.grid) && Number.isFinite(track.bpm) && track.bpm > 0;
-export function beatPosition(track, position) {
-  return hasBeatgrid(track) ? modulo(createBeatgrid(track).beatAt(position),4) : null;
-}
-function requireGrid(track) {
-  if (!hasBeatgrid(track)) throw new Error('Add or analyze a beatgrid before using Smart Sync.');
-  if (track.gridMarkers?.length && !track.gridWarpMarkers?.length) throw new Error('Legacy marker annotations need tempo values before warped Smart Sync.');
-  createBeatgrid(track);
-}
-function loopBounds(deck){
-  if(!deck.loop)return null;
-  const start=deck.loopIn,end=deck.loopOut;
-  if(!Number.isFinite(start)||!Number.isFinite(end)||start<0||end>deck.track.duration||end<=start)throw new RangeError('Invalid Smart Sync loop bounds.');
-  return{start,end};
-}
-function barCompatible(deck){
-  if(!deck.loop)return true;
-  const grid=createBeatgrid(deck.track),span=grid.beatAt(deck.loopOut)-grid.beatAt(deck.loopIn);
-  return span>0&&Math.round(span/4)>=1&&Math.abs(span/4-Math.round(span/4))<1e-6;
-}
 const transportSignature=deck=>JSON.stringify([!!deck.loop,deck.loopIn,deck.loopOut,!!deck.reverse,deck.stemSlip||'off']);
-export function alignedBarPosition(track,position,primaryTrack,primaryPosition,loop=null){
-  const phase=beatPosition(primaryTrack,primaryPosition),grid=createBeatgrid(track),ownBeat=grid.beatAt(position);
-  const from=loop?.start??0,to=loop?.end??track.duration;
-  if(from<0||to>track.duration||to<=from)throw new RangeError('Invalid Smart Sync alignment bounds.');
-  const first=Math.ceil((grid.beatAt(from)-phase)/4),last=Math.ceil((grid.beatAt(to)-phase)/4)-1;
-  const bar=Math.min(last,Math.max(first,Math.round((ownBeat-phase)/4)));
-  const candidates=[bar,bar-1,bar+1].filter(n=>n>=first&&n<=last).map(n=>grid.timeAt(n*4+phase))
-    .filter(p=>p>=from&&p<to).sort((a,b)=>Math.abs(a-position)-Math.abs(b-position));
-  if(!candidates.length)throw new Error('No bar position can be aligned within this track or active loop.');
-  return candidates[0];
-}
 export function createSmartSync({engine, state, externalLeader=()=>null}) {
   const revisions = new WeakMap();
   const pendingPresses = new WeakMap();
@@ -67,11 +37,7 @@ export function createSmartSync({engine, state, externalLeader=()=>null}) {
     const others = state.decks.filter(d => d !== deck && engaged(d));
     return others.find(d => d.syncRole === 'primary') || others.find(d => d.playing) || others[0];
   }
-  function rateFor(deck, primary) {
-    const rate = (syncBPM || gridBPM(primary.track,engine.position(primary))*engine.audibleRate(primary)) / deck.track.bpm;
-    if (!Number.isFinite(rate) || rate < .25 || rate > 4) throw new Error('The matched tempo is outside the current transport range.');
-    return rate;
-  }
+  const rateFor=(deck,primary)=>matchedRate(deck,primary,{engine,targetBPM:syncBPM});
   function validateTransport(deck, primary, allowReverseClock=false) {
     for (const d of [deck,primary]) {
       requireGrid(d.track);
@@ -206,6 +172,7 @@ export function createSmartSync({engine, state, externalLeader=()=>null}) {
   function setMaster(deck) {
     if (!enabled() || externalLeader()?.valid()) return false;
     requireGrid(deck.track);
+    const previousMembers=engaged(deck)?[]:state.decks.filter(other=>other!==deck&&engaged(other));
     const bpm=engaged(deck)&&syncBPM?syncBPM:gridBPM(deck.track,engine.position(deck))*engine.audibleRate(deck);
     if(!Number.isFinite(bpm)||bpm<=0)throw new Error('Set a valid master BPM before using Sync.');
     if(!engaged(deck)||deck.syncRole!=='primary'||syncBPM!==bpm)
@@ -215,6 +182,8 @@ export function createSmartSync({engine, state, externalLeader=()=>null}) {
     for(const other of state.decks)if(other!==deck&&other.syncRole==='primary')other.syncRole='secondary';
     deck.sync=true;deck.syncRole='primary';
     deck.syncState=deck.playing?(barCompatible(deck)?'beat':'tempo'):'armed';
+    // Unmatched previous members keep their audio, not a claim of joining this master.
+    previousMembers.forEach(disengage);
     return true;
   }
   async function start(deck,{isCurrent=()=>true}={}) {

@@ -10,7 +10,7 @@ For manual matching, turn Sync OFF, adjust the incoming TEMPO and use brief jog 
 
 The song already playing is the reference for an incoming transition. Confirm the outgoing deck’s **MASTER** indicator, then press Sync on the **incoming** deck. The incoming song should match the outgoing song’s tempo; starting a second song must not be treated as permission to slow the outgoing master.
 
-Explicit MASTER selection lets you choose the reference. If the reference looks wrong, pause the incoming song and check MASTER and Sync mode before trying again.
+Explicit MASTER selection lets you choose the reference. Activating a previously unsynced master creates a new Smart Sync group: earlier members keep their current speed and leave Sync in relative-tempo state. Press Sync on a deck to join the new reference. If the reference looks wrong, pause the incoming song and check MASTER and Sync mode before trying again.
 
 ## Simple Sync
 
