@@ -1,0 +1,112 @@
+{
+  "date": "2026-11-30",
+  "version": "0.1.156",
+  "sourceCommit": "50a27c0825f5d9fb702b0c9fcae6c412159e6898",
+  "archiveSHA256": "7dc3d781dae1df23a5949ac4369dbd6cd1e1e78b81812160f733238c549a9db2",
+  "scope": "One actual packaged isolated native external recording stop and fresh capture; original main remains separately stopped. No new runtime/build or broad test suite.",
+  "executedNativeCheck": {
+    "completed": true,
+    "scope": "Actual recording buttons, native codec and externally initiated recorder.stop; source regression separately controls error ordering. No encoder fault, listening, hardware or saved-file acceptance.",
+    "firstCapture": {
+      "bytes": 231,
+      "type": "audio/webm;codecs=opus"
+    },
+    "nextCapture": {
+      "bytes": 231,
+      "type": "audio/webm;codecs=opus"
+    },
+    "controls": {
+      "observed": 109,
+      "retained": 109
+    },
+    "previews": {
+      "observed": 8,
+      "retained": 8
+    },
+    "allStopped": true,
+    "physicalMuted": true
+  },
+  "isolation": {
+    "entry": "Checks / Core transport ownership",
+    "route": "/prototype/core-ownership-check.html",
+    "uniqueNonpersistentPartition": true,
+    "permissionsDenied": true,
+    "source": "desktop/playback-check-window.cjs",
+    "generatedTracks": 8,
+    "unrelatedRunButtonsUsed": false,
+    "savedFileOrCaptureDecode": false
+  },
+  "mainRecovery": {
+    "initialAndFinalObserved": true,
+    "tracks": 25,
+    "positionsSeconds": [
+      6.927,
+      206.068
+    ],
+    "masterDB": -10.08,
+    "meter": "negative infinity",
+    "playControls": 2,
+    "tempoControls": 2,
+    "EQControls": 6,
+    "levelControls": 2,
+    "materializedLibraryPreviews": 12,
+    "mainPlaySyncCueRecordingStartInvoked": false,
+    "recordingIdleObserved": true,
+    "diagnosticRetired": true,
+    "normalQuitAndProcessAbsenceVerified": true,
+    "closedProfileBackup": {
+      "files": 282,
+      "logicalBytes": 221736743,
+      "hashSizeMtimeEqual": true,
+      "separateInodes": true,
+      "processAbsent": true,
+      "backup": "local-evidence/profile-recovery/post-native-recording-156"
+    },
+    "reopenedMainStopped": true,
+    "wholeMetadataExportCompared": false
+  },
+  "mute": {
+    "device": "MacBook Pro Speakers",
+    "initialObservation": "Volume62.5%,Mute unchecked; explicitly checked before opening app",
+    "finalObservation": "Volume62.5% unchanged,Mute checked",
+    "isolatedGraphMuted": true,
+    "continuousAcousticSilenceClaim": false,
+    "ownerListening": false,
+    "hercules": "Deferred"
+  },
+  "reuse": {
+    "prior156Package6of6": "desktop-0.1.156-playback-core-safety-inspection.json; actualASARhash rechecked, inspection not rerun",
+    "focusedSourceRegressions": "CORE_SAFETY_156_2026-11-29.json; not rerun",
+    "repeat150": "Current repeat-restart.js bytes equal verified immutable df422ba6 module; existing CORE-REPEAT-01/source and ordinary native evidence reused, no extra Repeat test",
+    "acceptedOrdinaryMixing": "53manual/jog/EQ/Cue/stop and109restart reused where unchanged"
+  },
+  "delivery": {
+    "currentAndPlaybackLaunchers": "Promoted155to156 after observed native recovery; named156retained",
+    "retainedPrivateBuilds": [
+      "0.1.155 rollback",
+      "0.1.156 current"
+    ],
+    "packageStageAbsent": true,
+    "public152Unchanged": true,
+    "runtimeControlsLayoutsWaveformsChanged": false,
+    "originalMusicRecordingsRecoveryDeleted": false
+  },
+  "toolNotes": [
+    "Native Escape did not dismiss the Window menu; exposed AX Cancel did. No product playback action.",
+    "Quit followed by an app AX request showed a reopened main; that observation was not used as process-absence proof. Later explicit Quit without another app request was verified process-absent by CLI before backup and explicit reopen."
+  ],
+  "remaining": [
+    "Owner musical Sync/pop/visual/matched-volume listening; no unmute authorization",
+    "Actual codec-error/partial-file decode/save/audio-quality and crash/disk recovery",
+    "Native cold-seek/actual-DSP/gridTimeline follow-through",
+    "Native pending Repeat supersession/reverse-specific acceptance",
+    "Hercules remains deferred, not an MVP gate"
+  ],
+  "fullGoalComplete": false,
+  "privateEvidence": "local-evidence/desktop-156-native-2026-11-30/",
+  "independentReview": {
+    "result": "No blocker in narrow native recovery claim",
+    "checks": "Actual native externalstop/data/UI/freshcapture, observed node counts, main restored fields, diagnostic isolation and final mute",
+    "limits": "Observed109controls/8previews use isConnected; final main AX counts do not prove cross-restart node identity. No decoder/encoder-fault/acoustic/listening/fullgoal acceptance."
+  }
+}
