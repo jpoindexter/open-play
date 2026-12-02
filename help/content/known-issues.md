@@ -1,8 +1,8 @@
 ## Current release status
 
-The [source repository](https://github.com/jpoindexter/open-play) is public under **MIT**, with a README, contribution guide, issue/PR templates and private security reporting. See [Source and contributions](/contributing/).
+The [source repository](https://github.com/openplay-dj/open-play) is public under **MIT**, with a README, contribution guide, issue/PR templates and private security reporting. See [Source and contributions](/contributing/).
 
-[Open Play Preview 0.1.152](https://github.com/jpoindexter/open-play/releases/tag/v0.1.152-preview.1) is available as an early Apple Silicon Mac prerelease. The app and DMG are Developer ID signed; the DMG is notarized and stapled. This is not a stable production-performance release. Final listening/visual/volume, controller/headphone routing and broader clean-machine/recovery acceptance remain unfinished.
+[Open Play Preview 0.1.152](https://github.com/openplay-dj/open-play/releases/tag/v0.1.152-preview.1) is available as an early Apple Silicon Mac prerelease. The app and DMG are Developer ID signed; the DMG is notarized and stapled. This is not a stable production-performance release. Final listening/visual/volume, controller/headphone routing and broader clean-machine/recovery acceptance remain unfinished.
 
 The private Playback Test151library stays separate. The interface/screenshots in this guide retain their explicit **0.1.89** reference; this release does not claim every current control has been walked through again. Follow [installation and safe replacement](/installation/).
 
@@ -38,7 +38,7 @@ Provider, Link, external-control and some file-operation surfaces remain explici
 
 ## Report a problem
 
-Use the [Open Play beta bug report](https://github.com/jpoindexter/open-play/issues/new?template=beta-bug-report.yml). The public repository also offers [a blank issue](https://github.com/jpoindexter/open-play/issues/new) with the checklist below. Filing reports requires a GitHub account; this help site has no separate support inbox or upload service.
+Use the [Open Play beta bug report](https://github.com/openplay-dj/open-play/issues/new?template=beta-bug-report.yml). For setup questions and open-ended feedback, use [community Discussions](https://github.com/openplay-dj/open-play-feedback/discussions). The checklist below describes useful bug details. Filing reports requires a GitHub account; this help site has no separate support inbox or upload service.
 
 1. App version, macOS/Mac model, audio output and controller setup.
 2. Exact steps, expected result and actual result; say once/repeatedly.
@@ -48,4 +48,4 @@ Use the [Open Play beta bug report](https://github.com/jpoindexter/open-play/iss
 Review screenshots/logs for private paths and names. Do not attach songs, full mixes, private backups, account credentials or other people’s data by default. Describe a recording first; agree an appropriate diagnostic excerpt if needed.
 
 
-For security vulnerabilities, use [private vulnerability reporting](https://github.com/jpoindexter/open-play/security/advisories/new) instead of a public issue. See the project’s [security guidance](https://github.com/jpoindexter/open-play/blob/main/SECURITY.md).
+For security vulnerabilities, use [private vulnerability reporting](https://github.com/openplay-dj/open-play/security/advisories/new) instead of a public issue. See the project’s [security guidance](https://github.com/openplay-dj/open-play/blob/main/SECURITY.md).
