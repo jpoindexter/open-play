@@ -2,7 +2,7 @@
 
 Independent DJ software for mixing local music. Two or four decks, readable frequency-colored waveforms, a central mixer and a library with waveform previews.
 
-[Mac preview](https://github.com/jpoindexter/open-play/releases/tag/v0.1.152-preview.1) · [Try locally](#run-locally) · [User manual](https://open-play-help.vercel.app/) · [Contribute](CONTRIBUTING.md) · [Report a bug](https://github.com/jpoindexter/open-play/issues/new/choose) · [MIT license](LICENSE)
+[Mac preview](https://github.com/openplay-dj/open-play/releases/tag/v0.1.152-preview.1) · [Try locally](#run-locally) · [User manual](https://open-play-help.vercel.app/) · [Contribute](CONTRIBUTING.md) · [Report a bug](https://github.com/openplay-dj/open-play/issues/new/choose) · [MIT license](LICENSE)
 
 ![Open Play with two compact decks, a central mixer and library waveform previews](help/assets/screenshots/workspace-two-decks.jpg)
 
@@ -10,13 +10,13 @@ Independent DJ software for mixing local music. Two or four decks, readable freq
 
 ## Status
 
-**Early preview; contributors welcome.** [Download Open Play Preview 0.1.152 for Apple Silicon Macs](https://github.com/jpoindexter/open-play/releases/tag/v0.1.152-preview.1). This Developer ID signed, notarized DMG is an evaluation prerelease. Musical Sync, intermittent pops/stalls, matched output volume, controller/headphone routing and broader clean-machine compatibility still have open acceptance gates. Keep an independent music/metadata backup and avoid relying on this preview for live performances. See [known issues](docs/beta/KNOWN_ISSUES.md) and the [beta plan](docs/delivery/PUBLIC_BETA_PLAN.md).
+**Early preview; contributors welcome.** [Download Open Play Preview 0.1.152 for Apple Silicon Macs](https://github.com/openplay-dj/open-play/releases/tag/v0.1.152-preview.1). This Developer ID signed, notarized DMG is an evaluation prerelease. Musical Sync, intermittent pops/stalls, matched output volume, controller/headphone routing and broader clean-machine compatibility still have open acceptance gates. Keep an independent music/metadata backup and avoid relying on this preview for live performances. See [known issues](docs/beta/KNOWN_ISSUES.md) and the [beta plan](docs/delivery/PUBLIC_BETA_PLAN.md).
 
 The source is available to study, fork, modify and contribute under MIT. It is not a claim of complete Serato, rekordbox or Traktor parity. Experimental and simulated features are labelled. Original music and personal library data are not required to contribute.
 
 ## Install the Mac preview
 
-1. Download the `.dmg` from the [versioned prerelease](https://github.com/jpoindexter/open-play/releases/tag/v0.1.152-preview.1). It targets **Apple Silicon (arm64)**; Intel is not included.
+1. Download the `.dmg` from the [versioned prerelease](https://github.com/openplay-dj/open-play/releases/tag/v0.1.152-preview.1). It targets **Apple Silicon (arm64)**; Intel is not included.
 2. Open the disk image and drag **Open Play Preview** to **Applications**. Eject the image, then open the installed app.
 3. Start at low output volume and follow the [first-mix guide](https://open-play-help.vercel.app/first-mix/). Keep your original songs.
 
@@ -40,7 +40,7 @@ The browser workspace is the simplest way to explore or contribute. No npm insta
 Prerequisites: Git, Python 3.9+ and a recent browser. This server command has been checked on macOS; Windows server support is not established.
 
 ```sh
-git clone https://github.com/jpoindexter/open-play.git
+git clone https://github.com/openplay-dj/open-play.git
 cd open-play
 python3 scripts/serve_prototype.py --port 8848
 ```
@@ -75,8 +75,10 @@ For manual-site work, follow [help/README.md](help/README.md). The desktop packa
 
 Useful contributions include reproducible Sync/audio bug reports, clearer waveform feedback, import/recovery improvements, control accessibility, documentation and carefully scoped fixes. For a large feature, open an issue first so we can agree on scope.
 
-- [Bugs and feature requests](https://github.com/jpoindexter/open-play/issues/new/choose)
-- [Pull requests](https://github.com/jpoindexter/open-play/pulls)
+- [Bugs and feature requests](https://github.com/openplay-dj/open-play/issues/new/choose)
+- [Questions and general feedback](https://github.com/openplay-dj/open-play-feedback/discussions)
+- [Support guide](SUPPORT.md)
+- [Pull requests](https://github.com/openplay-dj/open-play/pulls)
 - [Private security reports](SECURITY.md)
 
 Do not attach songs, full mixes, library backups, credentials or private research dumps. Generated audio and small redacted reproductions are preferred.
@@ -99,4 +101,4 @@ Original Open Play code is [MIT licensed](LICENSE). Third-party code retains its
 
 ## Maintainer notes and history
 
-The [current handoff](handoffs/current.md) and [build plan](FULL_BUILD_PLAN.md) retain detailed evidence and remaining gates. [Earlier README checkpoints](https://github.com/jpoindexter/open-play/blob/4ab279c2954ab6a4d00bdd0c2c820205053b541c/README.md) remain in Git history. The [original project brief](PROJECT_PROMPT.md) is preserved.
+The [current handoff](handoffs/current.md) and [build plan](FULL_BUILD_PLAN.md) retain detailed evidence and remaining gates. [Earlier README checkpoints](https://github.com/openplay-dj/open-play/blob/4ab279c2954ab6a4d00bdd0c2c820205053b541c/README.md) remain in Git history. The [original project brief](PROJECT_PROMPT.md) is preserved.

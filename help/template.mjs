@@ -13,11 +13,11 @@ export function template(page, body, headings) {
 <body><a class="skip" href="#content">Skip to content</a>
 <header class="topbar"><a class="brand" href="/" aria-label="Open Play Help home">openplay<span>Help & manual</span></a>
 <form class="search" role="search" action="/" method="get"><label for="search">Search the manual</label><input id="search" name="q" type="search" placeholder="Search controls, topics, fixes…" autocomplete="off"><button type="submit">Search</button></form>
-<a class="report-link" href="https://github.com/jpoindexter/open-play/issues/new?template=beta-bug-report.yml">Report a bug ${arrow}</a>
+<a class="report-link" href="https://github.com/openplay-dj/open-play/issues/new?template=beta-bug-report.yml">Report a bug ${arrow}</a>
 <button class="nav-toggle" type="button" aria-controls="manual-nav" aria-expanded="false">Contents</button></header>
 <div class="shell"><nav id="manual-nav" class="sidebar" aria-label="Manual contents"><p class="edition">PRE-RELEASE GUIDE <span>Interface reference v${version}</span></p>
 ${groups.map(([group, entries]) => `<section><h2>${group}</h2>${entries.map(([slug, title]) => `<a href="${href(slug)}" ${slug === page.slug ? 'aria-current="page"' : ''}>${escape(title)}</a>`).join('')}</section>`).join('')}
-<p class="nav-foot">Built for local music.<br><a href="https://github.com/jpoindexter/open-play">MIT source on GitHub ↗</a></p></nav>
+<p class="nav-foot">Built for local music.<br><a href="https://github.com/openplay-dj/open-play">MIT source on GitHub ↗</a></p></nav>
 <main id="content" tabindex="-1"><section id="search-results" hidden aria-label="Search results"><h1>Search the manual</h1><p id="search-status" role="status"></p><div id="matches"></div><button id="close-search" type="button">Back to this article</button></section>
 <article id="article"><div class="breadcrumb"><a href="/">Manual</a><span aria-hidden="true">/</span>${escape(page.group)}</div>
 <p class="eyebrow">${escape(page.group)}</p><h1>${escape(page.title)}</h1><p class="lead">${escape(page.description)}</p>

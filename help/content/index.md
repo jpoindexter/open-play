@@ -2,7 +2,7 @@
 
 ## Get the source or contribute
 
-Open Play is now [public on GitHub](https://github.com/jpoindexter/open-play) under the [MIT License](https://github.com/jpoindexter/open-play/blob/main/LICENSE). You can fork the code, run the browser workspace locally, report problems and contribute improvements. Start with [Source and contributions](/contributing/).
+Open Play is now [public on GitHub](https://github.com/openplay-dj/open-play) under the [MIT License](https://github.com/openplay-dj/open-play/blob/main/LICENSE). You can fork the code, run the browser workspace locally, report problems and contribute improvements. Start with [Source and contributions](/contributing/).
 
 The latest recorded private desktop candidate is **0.1.151**. Publishing the source does not publish a desktop installer or certify audio, installation or controller support. [Current release status](/known-issues/) lists the remaining gates.
 
