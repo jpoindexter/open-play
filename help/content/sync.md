@@ -35,3 +35,7 @@ For a constant small offset, nudge the incoming deck. For a growing offset, exam
 ## A pop or stall is a separate problem
 
 Intermittent Sync pops and four-deck waveform stalls remain open. Clean later attempts do not erase an earlier failure. Note which deck was clicked, playing states, MASTER, mode, song positions and any concurrent load/analysis; preserve a master capture if available. Follow [Troubleshooting](/troubleshooting/#pops-clicks-or-stalls) instead of repeating clean attempts.
+
+## MASTER changes in newer private builds
+
+Private builds 0.1.158–0.1.159 revoke obsolete pending alignment when MASTER changes and avoid claiming beat-lock for earlier unmatched decks. **REL** means relative tempo, not confirmed beat alignment. Check the incoming deck's state after changing the reference. Source and muted native checks do not prove that the music is on beat; the current listening/visual/volume gate remains open. These fixes are newer than the public 0.1.152 installer. See [release notes](/updates/).

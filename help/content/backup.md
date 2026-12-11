@@ -37,3 +37,7 @@ Invalid backup data should be rejected without replacing valid current state. Pr
 Keep original media, downloaded captures and metadata exports. If the app reports blocked recovery, do not overwrite the stored record or delete the profile. Record the version, visible error and last action, then [report the problem](/known-issues/#report-a-problem).
 
 Private upgrade/reload checks cover specific paths. Full clean-machine, crash, downgrade and all-version migration acceptance remains incomplete. Follow an owner-supplied recovery procedure for your exact build.
+
+## Restore while analysis is running
+
+In private builds 0.1.155 and later, finish active/queued analysis before restoring a metadata backup. If Restore asks you to wait, let analysis settle and explicitly select the backup again; the rejected attempt should not apply metadata. This prevents older analysis work from overwriting a newly restored record. The public 0.1.152 installer predates this guard. Broader crash/quota and migration recovery remain open. See [release notes](/updates/).
