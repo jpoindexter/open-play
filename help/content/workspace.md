@@ -33,3 +33,7 @@ Settings tabs remain at the top while scrolling. When a nested page opens from S
 Deck letters/numbers identify each track’s transport and tempo. Mixer channel labels identify the audio they affect. A crossfader assignment of **A**, **B** or through determines how the bottom crossfader affects a channel; it does not change which song is loaded.
 
 Hover a control for its tooltip. For keyboard operation, focus controls and use their supported keys; [shortcuts](/keyboard/) are suppressed in text fields and dialogs. Reset support varies by control; do not assume every switch or button resets on double-click.
+
+## Current layout refinements
+
+Private 0.1.157 keeps Compact tool buttons from shrinking inside their existing scroll rail; 0.1.160 centers wrapped platter captions. The controls and waveform previews remain. The screenshots in this guide retain the 0.1.89 reference and do not show every newer layout correction. See [versioned updates](/updates/).

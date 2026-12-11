@@ -31,3 +31,7 @@ Loops need a valid nonzero duration. Check the active loop indicator and listen 
 ## Other pad modes
 
 The deck offers Stems, Pitch and Slicer surfaces in addition to Cues and Loops. These have their own preparation, held-key and mode rules. Read [Advanced features](/advanced/) before relying on them in a set. Switching a view is not a reason to assume playback has stopped; pause explicitly when finishing.
+
+## Overlapping Cue holds in newer private builds
+
+Private build 0.1.158 corrects overlapping temporary Cue/hot-cue holds: an audition that began paused should return paused after release, while an intentional Play latch can continue. Ordinary Cue instructions above still apply. The recorded native check used controlled synthetic input; physical overlapping keys/pointer gestures remain a separate check. This fix is newer than the public 0.1.152 installer. See [release notes](/updates/).

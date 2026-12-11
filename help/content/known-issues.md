@@ -4,7 +4,7 @@ The [source repository](https://github.com/jpoindexter/open-play) is public unde
 
 [Open Play Preview 0.1.152](https://github.com/jpoindexter/open-play/releases/tag/v0.1.152-preview.1) is available as an early Apple Silicon Mac prerelease. The app and DMG are Developer ID signed; the DMG is notarized and stapled. This is not a stable production-performance release. Final listening/visual/volume, controller/headphone routing and broader clean-machine/recovery acceptance remain unfinished.
 
-The private Playback Test151library stays separate. The interface/screenshots in this guide retain their explicit **0.1.89** reference; this release does not claim every current control has been walked through again. Follow [installation and safe replacement](/installation/).
+The latest delivered private Playback Test **0.1.160** and its library stay separate. Newer source fixes do not update the public **0.1.152** installer; see [release notes and updates](/updates/). The interface/screenshots in this guide retain their explicit **0.1.89** reference; this release does not claim every current control has been walked through again. Follow [installation and safe replacement](/installation/).
 
 Earlier computer-audio sessions accepted specific manual mixing, EQ, Cue and Sync paths. They do not establish every current mode, song, device or long session. Package startup is separate from audible acceptance.
 

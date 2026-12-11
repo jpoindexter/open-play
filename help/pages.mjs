@@ -1,10 +1,11 @@
 export const version = '0.1.89';
-export const updated = '13 November 2026';
+export const updated = '11 December 2026';
 export const groups = [
   ['Start here', [
     ['index', 'Open Play manual', 'Learn the workspace, mix two tracks and find a control.'],
     ['first-mix', 'Your first mix', 'Import two songs and make a manual transition.'],
-    ['installation', 'Install and update', 'Private builds, safe upgrades and supported systems.'],
+    ['installation', 'Install and update', 'Public Mac preview, safe upgrades and supported systems.'],
+    ['updates', 'Release notes and updates', 'Public preview, newer development fixes and what remains open.'],
     ['workspace', 'Workspace and layouts', 'Decks, mixer, waveforms, library and Settings.']
   ]],
   ['Mixing', [

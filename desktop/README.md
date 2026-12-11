@@ -2,7 +2,7 @@
 
 [Download public preview0.1.152](https://github.com/jpoindexter/open-play/releases/tag/v0.1.152-preview.1) for Apple Silicon. This is a Developer ID signed, notarized evaluation prerelease with known listening/device/reliability limits; use the [installation manual](https://open-play-help.vercel.app/installation/).
 
-Open Play Preview has a separate profile/partition/port18776. It retains the existing browser engine, controls and waveform previews. Private Playback Test154remains separate on18775; Current/Playback launchers open154. The packaged late-disconnect ownership repair and stopped main recovery are recorded in [the private154receipt](../docs/prototype/DESKTOP_154_CORE_2026-11-29.json); prior153recording evidence is retained. Listening and controller acceptance remain separate. No native audio rewrite or automatic updater is introduced.
+Open Play Preview has a separate profile/partition/port18776. It retains the existing browser engine, controls and waveform previews. The latest delivered private Playback Test is **0.1.160** on18775; Current/Playback launchers target160. Its newer recording, transport, Cue, Sync and Compact-control changes are development work, not an update to the public152installer. [Exact160delivery and limits](../docs/prototype/DESKTOP_160_CORE_2026-11-30.json) and [update history](../CHANGELOG.md) distinguish source, muted checks and owner listening. No native audio rewrite or automatic updater is introduced.
 
 Maintainers: [current release procedure](RELEASE.md) documents immutable packaging, exact certificate selection, Keychain notarization, the signed DMG and clean-up boundaries. The current packager needs its generated fixture references; this is not a fresh-clone one-command build.
 

@@ -1,5 +1,15 @@
 # Mac beta distribution readiness
 
+## Current published preview — status reviewed11December2026
+
+Public **0.1.152** for Apple Silicon was published13November2026 with Developer ID signatures, accepted notarization, a stapled DMG and verified release-asset digest. Native fresh-profile generated-file import/stopped restart was executed on this Mac; broader OS/clean-machine/update/recovery and musical/device acceptance remain open. [Distribution receipt](../delivery/MAC_PREVIEW_152_2026-11-13.json) · [Installation](https://open-play-help.vercel.app/installation/).
+
+The latest delivered private test is **0.1.160**. It is not a newer public release. See [current private delivery](../prototype/DESKTOP_160_CORE_2026-11-30.json) and [updates](../../CHANGELOG.md). Main now requires PRs and blocks force pushes/deletion, including admins. No distribution or audio work was performed for this documentation update.
+
+## Historical private preflights
+
+The dated146/147results and remaining-gate statements below describe those historical artifacts. They do not supersede the later signed/notarized152preview receipt above.
+
 ## Current exact-artifact preflight — 4 November2026 /0.1.146
 
 Current/default147 has separate stopped native evidence; the exact distribution preflight below remains146. No147Gatekeeper/notarization/install result is claimed. [147native delivery](../prototype/GRID_LINES_147_NATIVE_RESUME.json).
