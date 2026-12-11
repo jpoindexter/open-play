@@ -1,6 +1,6 @@
 # Open Play support
 
-Start with the [manual](https://open-play-help.vercel.app/), [first mix](https://open-play-help.vercel.app/first-mix/) and [known issues](https://open-play-help.vercel.app/known-issues/).
+Start with the [manual](https://open-play-help.vercel.app/), [first mix](https://open-play-help.vercel.app/first-mix/), [known issues](https://open-play-help.vercel.app/known-issues/) and [updates](https://open-play-help.vercel.app/updates/).
 
 ## Report a bug
 
@@ -11,6 +11,12 @@ Report a one-off event as a one-off. You do not need to keep replaying clean cas
 ## Questions and ideas
 
 Use [Q&A](https://github.com/openplay-dj/open-play-feedback/discussions/categories/q-a) for installation or controls, [General](https://github.com/openplay-dj/open-play-feedback/discussions/categories/general) for open-ended feedback, and the [feature form](https://github.com/openplay-dj/open-play/issues/new?template=feature_request.md) for a concrete change. Code and documentation contributions use pull requests in the [source repository](https://github.com/openplay-dj/open-play).
+
+The public Mac installer remains 0.1.152; the latest delivered private candidate is 0.1.160. Include which one you used. No response deadline, controller certification or complete competitor parity is promised.
+
+## Protect your music and data
+
+Issues and discussions are public. Review screenshots/logs and remove private paths, names and credentials. Do not upload songs, full mixes, profile/library backups or private research. Keep originals, metadata exports and needed downloaded recordings before upgrading or troubleshooting.
 
 ## Private reports
 

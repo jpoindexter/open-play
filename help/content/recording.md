@@ -28,3 +28,7 @@ If recording fails, preserve any existing downloadable capture and the original 
 Describe whether the defect was audible through speakers/headphones, present in the downloaded master capture, visible only in waveforms, or uncertain. Those observations help distinguish output, transport and display problems.
 
 Do not upload copyrighted songs or full mixes by default. Use a concise description and privacy-reviewed screenshot first; agree a suitable diagnostic excerpt if needed. [Reporting guide](/known-issues/#report-a-problem).
+
+## Newer private-build recovery
+
+Private builds 0.1.153 and 0.1.156 add owned Start/Stop and external-stop recovery. If recording ends unexpectedly, check the panel's status and whether **Download capture** is available; preserve the capture before starting over. An external-stop check does not establish recovery from every encoder, disk or file-content failure. These changes are not in the public 0.1.152 installer. See [versioned updates](/updates/).

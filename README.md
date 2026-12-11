@@ -14,6 +14,12 @@ Independent DJ software for mixing local music. Two or four decks, readable freq
 
 The source is available to study, fork, modify and contribute under MIT. It is not a claim of complete Serato, rekordbox or Traktor parity. Experimental and simulated features are labelled. Original music and personal library data are not required to contribute.
 
+## Latest development and support
+
+The public installer remains **0.1.152**. The latest delivered private Playback Test is **0.1.160** (30 November 2026), including newer recording/queued-start safety, overlapping Cue, MASTER ownership and Compact control fixes. Those changes are in development source; they are not a replacement public installer. See the [update history](https://open-play-help.vercel.app/updates/) and [CHANGELOG](CHANGELOG.md) for scope and remaining listening/device gates.
+
+The canonical repository is **[openplay-dj/open-play](https://github.com/openplay-dj/open-play)**. The original repository has moved with its history and releases preserved; old links redirect. Use the separate [community Q&A and feedback space](https://github.com/openplay-dj/open-play-feedback/discussions) for questions, and [source Issues](https://github.com/openplay-dj/open-play/issues/new/choose) for bugs and concrete feature requests. See [SUPPORT.md](SUPPORT.md).
+
 ## Install the Mac preview
 
 1. Download the `.dmg` from the [versioned prerelease](https://github.com/openplay-dj/open-play/releases/tag/v0.1.152-preview.1). It targets **Apple Silicon (arm64)**; Intel is not included.

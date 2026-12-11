@@ -29,3 +29,9 @@ Use [Q&A](https://github.com/openplay-dj/open-play-feedback/discussions/categori
 ## Security reports
 
 Report vulnerabilities through [GitHub’s private vulnerability reporting](https://github.com/openplay-dj/open-play/security/advisories/new), rather than a public issue. Follow [SECURITY.md](https://github.com/openplay-dj/open-play/blob/main/SECURITY.md) for the supported scope and useful report details.
+
+## Current source and contribution status
+
+The repository's main branch is protected: use a topic branch and pull request. Force pushes and deletion are blocked, administrators are included, and review conversations must be resolved. Required approvals are set to zero so a solo maintainer can merge their own PR. Run the focused check for your change; no required GitHub CI contexts are configured.
+
+The public installer is 0.1.152; the latest delivered private candidate is 0.1.160. Keep those versions distinct in reports and documentation. See [release notes](/updates/) and the repository's [support guide](https://github.com/openplay-dj/open-play/blob/main/SUPPORT.md). The source now belongs to the Open Play organization; original history and releases are preserved.

@@ -61,6 +61,10 @@ Open a pull request from your branch into this repository's `main` branch. Expla
 
 A maintainer reviews the change before merge. Please keep review discussion constructive and about the work. Avoid mixing a bug fix with formatting sweeps, generated evidence dumps or unrelated features.
 
+## Protected main branch
+
+Push a topic branch and open a pull request. Main requires PRs, blocks force pushes/deletion and includes administrators. Resolve review conversations before merging. Required approvals are zero for solo-maintainer work; no required CI contexts are configured. Run and describe the focused local check appropriate to the change.
+
 ## Protect contributors and their music
 
 Never commit credentials, `.env` files, songs, mixes, personal library/profile backups, proprietary extracted assets, model weights or app packages. `local-evidence/` is ignored for local-only artifacts. Review filenames, screenshots and logs before posting them; a generated demo is usually enough for a minimal reproduction.

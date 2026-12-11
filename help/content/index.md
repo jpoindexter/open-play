@@ -4,7 +4,7 @@
 
 Open Play is now [public on GitHub](https://github.com/openplay-dj/open-play) under the [MIT License](https://github.com/openplay-dj/open-play/blob/main/LICENSE). You can fork the code, run the browser workspace locally, report problems and contribute improvements. Start with [Source and contributions](/contributing/).
 
-The latest recorded private desktop candidate is **0.1.151**. Publishing the source does not publish a desktop installer or certify audio, installation or controller support. [Current release status](/known-issues/) lists the remaining gates.
+The public download is **Open Play Preview 0.1.152** for Apple Silicon Macs. The latest delivered private Playback Test candidate is **0.1.160**; its newer fixes are not in the public installer. See [release notes and updates](/updates/) and [current limitations](/known-issues/).
 
 ## Start mixing
 
@@ -35,7 +35,7 @@ This manual explains the pre-release project, including advanced surfaces that a
 
 ## About this guide
 
-The interface and screenshot reference is **Open Play 0.1.89**; source-publication and release-status information was updated **13 November 2026**. Your app’s window title identifies your version. Later fixes may change behavior; earlier builds can contain issues described here as repaired.
+The interface and screenshot reference is **Open Play 0.1.89**; release-status and help information was updated **11 December 2026**. Your app’s window title identifies your version. Later fixes may change behavior; earlier builds can contain issues described here as repaired.
 
 Screenshots show the recorded reference interface with generated demo tracks, captured in a separate browser session. They contain no private music library or physical hardware photos. Select an image or **Open full size** to read small control labels.
 

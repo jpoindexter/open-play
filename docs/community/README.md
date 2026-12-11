@@ -1,31 +1,30 @@
-# Open Play public community migration
+# Open Play public community
 
-Target organization: **openplay-dj**, selected by Jason on 2 December 2026. This is a prepared migration, not a completed transfer.
+Organization: **[openplay-dj](https://github.com/openplay-dj)**, created on GitHub Free on 11 December 2026. Jason is its sole owner. His primary contact email and GitHub Terms were supplied/accepted with his explicit authorization; private contact details are not part of this repository.
 
-## Current verified state
+## Public destinations
 
-- Source `jpoindexter/open-play` is already public and MIT licensed; forks, Issues and private vulnerability reporting are enabled.
-- The account owns `THEFT-DEV` and `brutal-sh`; no Open Play organization exists in its memberships.
-- Brutal separates source bugs/PRs from questions/general feedback in its feedback repository. Open Play will follow that routing.
-- Source labels now include `needs triage` and audio, Sync, waveform, library and controller areas.
-- Main remains on the existing delivered source. This draft changes support/navigation only, never playback, controls, waveform rendering, telemetry or release acceptance.
+- [openplay-dj/open-play](https://github.com/openplay-dj/open-play): original public MIT source, forks, bug/feature forms and pull requests.
+- [openplay-dj/open-play-feedback](https://github.com/openplay-dj/open-play-feedback): questions and general feedback, matching Brutal's source/community split. [Q&A](https://github.com/openplay-dj/open-play-feedback/discussions/categories/q-a) supports accepted answers; [General](https://github.com/openplay-dj/open-play-feedback/discussions/categories/general) is open-ended feedback.
+- [openplay-dj/.github](https://github.com/openplay-dj/.github): organization profile and public links.
+- [User manual](https://open-play-help.vercel.app/): help and updates on the existing Vercel project. Git pushes alone do not deploy it.
 
-## Required browser step
+## Transfer and protection
 
-Sign in at https://github.com/organizations/plan and create the **Free** organization `openplay-dj`. Keep Jason as owner; use his intended contact/billing details. Complete any GitHub verification or agreement in the browser. Do not select a paid plan or add other members.
+The existing source was transferred, not replaced by a fork or empty copy. Repository ID **1422019543**, all five pre-transfer branch SHAs, both tags, release ID **444106401** and both asset IDs/sizes/digests were compared before/after. Old owner links redirect. The shared local origin now uses the new canonical owner.
 
-## Apply after organization creation
+All three repositories protect `main`: pull requests required, administrators included, stale reviews dismissed, review conversations resolved, force pushes and deletion blocked. Required approvals remain zero for solo-maintainer work; no required CI contexts are configured. Never disable protection to land a change.
 
-1. Verify the signed-in CLI account is `jpoindexter` and its `openplay-dj` membership is active/admin. Do not transfer to an unverified destination.
-2. Re-read the original repository ID **1422019543**, branches, tags, release assets, labels and permissions against the ignored pre-transfer snapshot. Transfer the repository using GitHub's transfer action; do not make an empty replacement or fork. Verify the same ID under `openplay-dj/open-play`, with unchanged branch/tag SHAs and release asset digests.
-3. Create public `openplay-dj/open-play-feedback` from `feedback/`, with Issues and Discussions enabled, wiki disabled and `main` as default. Confirm the actual Q&A and General category slugs before publishing their links. Enable private security reporting on the canonical source repository; feedback routes suspected defects there.
-4. Create public `openplay-dj/.github` from `organization/` for the organization profile. Set the org display name, description and help URL. Preserve owner-only membership; do not grant new app or team access automatically.
-5. Update Open Play's shared local origin to the new canonical repository. Read back redirected old links, anonymous source access, templates, contribution links, releases and private vulnerability-reporting status. Preserve existing source/release IDs, tags and assets.
-6. Fast-forward the reviewed draft into main only when all destinations exist. Push and verify branch SHAs. Deploy the reviewed static help output to the existing Vercel project; do not move Vercel ownership or upload the app/repository/profile.
-7. Read back the live source bug form, feature form, feedback Q&A/General, organization profile, support links and help pages. Update Trello with actual/pending scope and the delivery receipt. Remove only disposable staging files after review; keep the small migration snapshot until verification completes.
+Source Issues retain existing triage/area labels. Suspected vulnerabilities use [private source reporting](https://github.com/openplay-dj/open-play/security/advisories/new); do not post them to Discussions. Community Issues route reporters to source forms or Discussions rather than creating duplicate defect histories.
 
-## Preservation and scope
+## Maintenance
 
-Do not move Brutal or THEFT repositories, publish private Trello history, import music/profiles/recordings, add telemetry, change app permissions, rebuild desktop binaries or claim core DJ/listening acceptance. Keep the existing public 0.1.152 preview and private 0.1.160 candidate separate. Historical evidence links may keep the old owner URL because GitHub redirects transferred repository links; active navigation uses the new canonical owner.
+The `feedback/` and `organization/` folders preserve the initial reviewable assets. Their published repositories are the live owners: update them through their protected-main PR workflows and reconcile these seed assets if intentionally reused. Do not copy a stale seed over later community changes.
 
-The `feedback/` and `organization/` files are reviewable source assets for the two small community repositories. They contain no runtime code, tokens, private diagnostic data or personal music.
+For source/help changes, start from current main, preserve current release/status content and use a focused PR. Run the existing help build/check, deploy only its prebuilt static output to the existing Vercel project, then inspect the public routes and GitHub destinations. Retain the delivery receipt and update the community tracking card.
+
+## Scope
+
+No Brutal/THEFT repositories, private Trello history, music, profiles, recordings, telemetry, app permissions or desktop binaries are moved or published by this setup. Public preview **0.1.152**, private candidate **0.1.160** and manual screenshot reference **0.1.89** remain distinct. Community publication does not establish listening or hardware acceptance. Historical receipts may retain old owner URLs because GitHub redirects transferred links.
+
+Preparation: [2 December receipt](../delivery/PUBLIC_COMMUNITY_2026-12-02.json). Completion evidence is recorded separately in the [11 December receipt](../delivery/PUBLIC_COMMUNITY_2026-12-11.json).

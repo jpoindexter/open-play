@@ -36,9 +36,13 @@ The first publication uses the existing `jasons-projects-998d5f27` team. GitHub 
 
 The local project link remains under ignored `.vercel/project.json`. Updating content rebuilds only `.vercel/output`, preserving that link. Review the deployed home, a deep article, search, mobile navigation and a real 404. Keep the previous deployment for rollback; use `vercel rollback` only for an actual bad publication.
 
-## Latest publication —13 November 2026
+## Latest publication —11 December 2026
 
-The production alias now includes 21 articles, the public MIT source/contribution guide and updated release/reporting information. The interface and screenshot reference remains explicitly0.1.89; latest recorded private desktop status is0.1.151. No desktop build or listening session was performed for this help-only update. [Deployment and public checks](../docs/delivery/HELP_SITE_2026-11-13.json).
+Production now has22articles, including a searchable update history; corrected public152/private160 status; newer recording, Cue, Sync, backup and Compact-control notes; and current reporting/contribution links. The10screenshots remain explicitly0.1.89references, not recaptured160images. The homepage's stale no-installer notice is corrected. No desktop build or listening session was performed.
+
+Deployed immutable content source `d72461a263781f4cc5b7e3cb5cd83ca03897eedb` through cached official Vercel CLI65.15.0 to `dpl_3eXJAbVN63DcdjmzQATrFq4qhKeu`. The production alias is anonymously accessible;12route/asset responses match reviewed bytes with security headers, including a real404. Browser search0.1.160finds5articles, mobile Contents opens and navigates to recording recovery, and temporary viewport override was reset. [Deployment and readback](../docs/delivery/HELP_SITE_2026-12-11.json).
+
+The canonical repository is `openplay-dj/open-play`, transferred on 11 December 2026 with original identity, history and release assets preserved. Questions/general feedback use `openplay-dj/open-play-feedback` Discussions; defects and contributions stay with source Issues/PRs. The previous stable deployment `dpl_iNA9mimBnSWt5UHDRHgVsREnCEJn` is retained for rollback.
 
 ## Content maintenance
 
@@ -47,7 +51,7 @@ The production alias now includes 21 articles, the public MIT source/contributio
 3. Build/check and inspect the affected reading/search/navigation path.
 4. Publish the exact reviewed output, record its URL/revision and update the existing DOC-001 card.
 
-No full parameter-parity, screen-reader, current listening or physical compatibility certification is implied. Ten unedited screenshots from the current candidate’s actual browser interface illustrate fifteen articles. Generated demo tracks keep private library data out of the site; they do not establish native/device or listening acceptance. A current owner walk-through and public installation procedures remain documented gaps.
+No full parameter-parity, screen-reader, current listening or physical compatibility certification is implied. Ten unedited screenshots from the recorded0.1.89demo-browser reference illustrate fifteen articles. Generated demo tracks keep private library data out of the site; they do not establish native/device or listening acceptance. A current owner walkthrough, broader clean-machine/update/recovery and device acceptance remain documented gaps.
 
 ## Screenshots
 

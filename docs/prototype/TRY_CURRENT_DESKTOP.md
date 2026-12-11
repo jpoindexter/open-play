@@ -1,8 +1,10 @@
-# Current private desktop 0.1.151
+# Current private desktop 0.1.160
 
-Current/default and playback launchers target **0.1.151 / source f0ebf35**. Native Help→Open Play manual/search + Enter is observed in the external browser. Local shortcut/Cue help and diagnostics remain. Exact package inspection passed 5/5.
+Current/Playback launchers target **0.1.160**, packaged from source `10462633d6cf329a9191d01a7ec089680a9c30b0`. The 30 November delivery restored the main25-track session paused, with saved positions/gains/core controls and25library previews. Recording was idle and its panel closed. This is the last delivered native observation, not a claim that the app is currently open.
 
-The main 25 rows, positions 6.927/206.068 seconds, master −10.08 dB, core controls and 12 visible previews recover. Current 151 and rollback 150 remain; closed-profile recovery is preserved. Output intentionally stays **0% / Mute enabled**; unmute only for an explicitly authorized listening session. Musical Sync, pops, matched volume and minimum public-release gates remain open; Hercules later. [Delivery and limits](HELP_MANUAL_151_2026-11-11.json).
+Newer source includes recording/transport ownership, Cue/MASTER handling and Compact layout refinements after the public **0.1.152** preview. See [the update history](../../CHANGELOG.md) and [exact160delivery receipt](DESKTOP_160_CORE_2026-11-30.json). Current-owner listening for musical Sync, pops, visual alignment and matched volume remains open; Hercules later. Keep unattended audio muted. No new desktop build or listening was performed for the11Decemberdocumentation update.
+
+Public downloads remain [Preview0.1.152](https://github.com/openplay-dj/open-play/releases/tag/v0.1.152-preview.1), using their own profile. Do not treat private160as a newly published installer or switch binaries against a live library. Download needed recordings and preserve original media/backups before any upgrade.
 
 --- Historical guides below; old current/default statements are superseded ---
 
