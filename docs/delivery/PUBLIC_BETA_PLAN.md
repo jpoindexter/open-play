@@ -8,7 +8,7 @@ All controls, layouts and library waveform previews remain. The preview uses its
 
 The latest delivered private candidate is **0.1.160**, with post152recording/transport ownership, Cue/MASTER and Compact-control refinements. It remains separate from the public152download. The [update history](../../CHANGELOG.md) and [delivery receipt](../prototype/DESKTOP_160_CORE_2026-11-30.json) state exact scope. The source remains public MIT at `jpoindexter/open-play`; the organization/community move is pending in draft PR2. Main now requires PRs, blocks force pushes/deletion and enforces admins; solo-maintainer approvals remain0.
 
-Public help is being refreshed with current version/channel information and the retained89screenshot reference. This documentation pass adds no listening, hardware or new installer acceptance.
+Public help now includes22articles, current public152/private160status, a searchable update history and the retained89screenshot reference; see [the11Decemberpublication receipt](HELP_SITE_2026-12-11.json). This documentation pass adds no listening, hardware or new installer acceptance.
 
 ## Next core work
 
