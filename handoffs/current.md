@@ -1,6 +1,6 @@
 ## Current private core candidate 0.1.160 — 30 November 2026
 
-Documentation follow-through11December2026: public help22articles, release history/support/contribution guidance refreshed; public152and private160stay distinct. GitHub About/release documentation updated with unchanged assets. Source changes use protected-main PR3; organization/community PR2remains pending. No new desktop/audio acceptance. [Publication receipt](../docs/delivery/HELP_SITE_2026-12-11.json).
+Documentation follow-through11December2026: public help22articles, release history/support/contribution guidance refreshed; public152and private160stay distinct. GitHub About/release documentation updated with unchanged assets. Source changes use protected-main PR3. The original source has now moved to openplay-dj; public feedback Discussions and the organization profile are published through the community follow-through in PR2. Main protections and original release assets are retained. No new desktop/audio acceptance. [Publication receipt](../docs/delivery/HELP_SITE_2026-12-11.json).
 
 Private160/source1046263 is current/default and open stopped. A reproduced four-deck Compact caption defect is corrected with text-align:center in the existing shared platter owner. In the actual isolated muted browser, wrapped REL center error changed from29.27 to0.008CSSpx with geometry/text retained;235controls and7ready preview nodes retained. Ordinary two-deck caption remains centered. This is source-browser geometry, not native REL-state/all-layout or musical acceptance. No engine/DSP/control/preview change, new test file, broad suite or soak.
 
@@ -32,7 +32,7 @@ REC-FIX-01 and CORE-FADER-01 meet only their narrow software/delivery criteria; 
 
 ## Public Mac preview0.1.152 —13November2026
 
-[Versioned Apple Silicon prerelease](https://github.com/jpoindexter/open-play/releases/tag/v0.1.152-preview.1) · [Exact distribution receipt](../docs/delivery/MAC_PREVIEW_152_2026-11-13.json).
+[Versioned Apple Silicon prerelease](https://github.com/openplay-dj/open-play/releases/tag/v0.1.152-preview.1) · [Exact distribution receipt](../docs/delivery/MAC_PREVIEW_152_2026-11-13.json).
 
 Developer ID signed app/DMG; Apple notarization Accepted without issues, DMG stapled/validated, installed app and image accepted as Notarized Developer ID. Native fresh-profile first launch, two owned WAV imports,2saved/0session-only and stopped normal restart executed. Controls/layouts/library previews remain; no DJ runtime change. The first unpublished staging-copy rejection was corrected with ditto and all14relative framework symlinks verified.
 
@@ -44,7 +44,7 @@ The public app uses a separate Open Play Preview profile/port18776. Private151an
 
 ## MIT source and contributor setup —13November2026
 
-Source is public at https://github.com/jpoindexter/open-play. Owner chose MIT; current source merged into main through PR1, with a newcomer README, contributor/security guidance, issue/PR templates and verified anonymous reads. Forks/issues and private vulnerability reporting are enabled. [Source delivery and limits](../docs/delivery/OPEN_SOURCE_2026-11-13.json). This publishes source, not a desktop beta: the151binary/audio session and owner listening gates are unchanged. Root notices are included by the next playback packaging path; future binary inclusion/trust and complete dependency/weight notices still need acceptance.
+Source is public at https://github.com/openplay-dj/open-play. Owner chose MIT; current source merged into main through PR1, with a newcomer README, contributor/security guidance, issue/PR templates and verified anonymous reads. Forks/issues and private vulnerability reporting are enabled. [Source delivery and limits](../docs/delivery/OPEN_SOURCE_2026-11-13.json). This publishes source, not a desktop beta: the151binary/audio session and owner listening gates are unchanged. Root notices are included by the next playback packaging path; future binary inclusion/trust and complete dependency/weight notices still need acceptance.
 
 ## Working public release — current candidate 0.1.151
 

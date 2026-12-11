@@ -2,6 +2,7 @@
 name: Feature or improvement
 about: Suggest a focused improvement or documentation change.
 title: "[Idea]: "
+labels: enhancement, needs triage
 ---
 
 ## User problem

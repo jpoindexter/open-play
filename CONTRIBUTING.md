@@ -4,14 +4,14 @@ Thanks for helping make local DJ mixing reliable and accessible. The first miles
 
 ## Start here
 
-1. Read the [README](README.md), [known issues](docs/beta/KNOWN_ISSUES.md) and existing [issues](https://github.com/jpoindexter/open-play/issues).
+1. Read the [README](README.md), [known issues](docs/beta/KNOWN_ISSUES.md) and existing [issues](https://github.com/openplay-dj/open-play/issues).
 2. Fork the repository to your GitHub account and clone your fork.
 3. Create a branch for one fix or improvement.
 
 ```sh
 git clone https://github.com/YOUR-USERNAME/open-play.git
 cd open-play
-git remote add upstream https://github.com/jpoindexter/open-play.git
+git remote add upstream https://github.com/openplay-dj/open-play.git
 git switch -c fix/describe-the-change
 python3 scripts/serve_prototype.py --port 8848
 ```
@@ -74,3 +74,7 @@ Report security vulnerabilities privately using [SECURITY.md](SECURITY.md), not 
 ## Licensing
 
 By submitting a contribution, you agree to license your original contribution under the project's [MIT License](LICENSE). Keep third-party copyright and license notices intact, and identify any externally sourced code or assets in your pull request. A project's code license does not automatically cover model weights, music or third-party dependencies.
+
+## Community and support
+
+Use [SUPPORT.md](SUPPORT.md) to choose between a source issue, a question or general feedback. Follow the [community conduct](CODE_OF_CONDUCT.md) in issues, pull requests and discussions.

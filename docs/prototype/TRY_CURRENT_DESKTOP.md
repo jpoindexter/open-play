@@ -4,7 +4,7 @@ Current/Playback launchers target **0.1.160**, packaged from source `10462633d6c
 
 Newer source includes recording/transport ownership, Cue/MASTER handling and Compact layout refinements after the public **0.1.152** preview. See [the update history](../../CHANGELOG.md) and [exact160delivery receipt](DESKTOP_160_CORE_2026-11-30.json). Current-owner listening for musical Sync, pops, visual alignment and matched volume remains open; Hercules later. Keep unattended audio muted. No new desktop build or listening was performed for the11Decemberdocumentation update.
 
-Public downloads remain [Preview0.1.152](https://github.com/jpoindexter/open-play/releases/tag/v0.1.152-preview.1), using their own profile. Do not treat private160as a newly published installer or switch binaries against a live library. Download needed recordings and preserve original media/backups before any upgrade.
+Public downloads remain [Preview0.1.152](https://github.com/openplay-dj/open-play/releases/tag/v0.1.152-preview.1), using their own profile. Do not treat private160as a newly published installer or switch binaries against a live library. Download needed recordings and preserve original media/backups before any upgrade.
 
 --- Historical guides below; old current/default statements are superseded ---
 

@@ -19,8 +19,8 @@ Owner musical Sync, audible pops, waveform alignment and matched-volume acceptan
 
 ## Public evaluation preview 0.1.152 — 13 November 2026
 
-[Versioned Apple Silicon DMG](https://github.com/jpoindexter/open-play/releases/tag/v0.1.152-preview.1): Developer ID signed, notarized and stapled. Separate Preview profile; manual updates. [Distribution receipt](docs/delivery/MAC_PREVIEW_152_2026-11-13.json). This is not a stable live-performance release or complete device/OS/recovery certification.
+[Versioned Apple Silicon DMG](https://github.com/openplay-dj/open-play/releases/tag/v0.1.152-preview.1): Developer ID signed, notarized and stapled. Separate Preview profile; manual updates. [Distribution receipt](docs/delivery/MAC_PREVIEW_152_2026-11-13.json). This is not a stable live-performance release or complete device/OS/recovery certification.
 
 ## Community and documentation — 11 December 2026
 
-Main is protected: PRs required, force pushes/deletion blocked, administrators included and review conversations resolved; zero required approvals and no required CI contexts. The public MIT source remains under `jpoindexter/open-play`. The organization/feedback setup is prepared in [draft PR #2](https://github.com/jpoindexter/open-play/pull/2), not applied. The manual's ten screenshots retain their explicit 0.1.89 interface reference; status and behavior notes are updated separately.
+Main is protected: PRs required, force pushes/deletion blocked, administrators included and review conversations resolved; zero required approvals and no required CI contexts. The public MIT source remains under `openplay-dj/open-play`. The organization/feedback setup is prepared in [draft PR #2](https://github.com/openplay-dj/open-play/pull/2), not applied. The manual's ten screenshots retain their explicit 0.1.89 interface reference; status and behavior notes are updated separately.

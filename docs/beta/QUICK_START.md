@@ -1,6 +1,6 @@
 # Your first mix in Open Play
 
-The public Apple Silicon evaluation preview is **0.1.152**; the latest delivered private Playback Test is **0.1.160**. Use the [versioned public download](https://github.com/jpoindexter/open-play/releases/tag/v0.1.152-preview.1) or the exact private build supplied by the maintainer, and check its window-title version. New private fixes do not update an older installer. Read the [current limitations](KNOWN_ISSUES.md) and [release notes](https://open-play-help.vercel.app/updates/).
+The public Apple Silicon evaluation preview is **0.1.152**; the latest delivered private Playback Test is **0.1.160**. Use the [versioned public download](https://github.com/openplay-dj/open-play/releases/tag/v0.1.152-preview.1) or the exact private build supplied by the maintainer, and check its window-title version. New private fixes do not update an older installer. Read the [current limitations](KNOWN_ISSUES.md) and [release notes](https://open-play-help.vercel.app/updates/).
 
 ## Prepare two songs
 

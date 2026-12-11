@@ -1,12 +1,12 @@
 # Public preview delivered; working-beta gates remain
 
-**13November2026:** [Open Play Preview0.1.152](https://github.com/jpoindexter/open-play/releases/tag/v0.1.152-preview.1) is the first public Apple Silicon Mac evaluation prerelease. Owner explicitly requested installer publication. Developer ID signatures, accepted notarization, stapled DMG, exact artifact trust and native fresh-profile import/restart are recorded in [the distribution receipt](MAC_PREVIEW_152_2026-11-13.json). Original source is public MIT; contributions and the illustrated manual are available.
+**13November2026:** [Open Play Preview0.1.152](https://github.com/openplay-dj/open-play/releases/tag/v0.1.152-preview.1) is the first public Apple Silicon Mac evaluation prerelease. Owner explicitly requested installer publication. Developer ID signatures, accepted notarization, stapled DMG, exact artifact trust and native fresh-profile import/restart are recorded in [the distribution receipt](MAC_PREVIEW_152_2026-11-13.json). Original source is public MIT; contributions and the illustrated manual are available.
 
 All controls, layouts and library waveform previews remain. The preview uses its own profile; private160and recovery remain separate. No engine/DSP/UI feature rewrite was needed for distribution. No personal music or model weights are bundled; installed Electron/Chromium and source notices are retained. GitHub topics/About, a versioned prerelease tag and linked help make the project discoverable.
 
 ## Current source, private candidate and support —11December2026
 
-The latest delivered private candidate is **0.1.160**, with post152recording/transport ownership, Cue/MASTER and Compact-control refinements. It remains separate from the public152download. The [update history](../../CHANGELOG.md) and [delivery receipt](../prototype/DESKTOP_160_CORE_2026-11-30.json) state exact scope. The source remains public MIT at `jpoindexter/open-play`; the organization/community move is pending in draft PR2. Main now requires PRs, blocks force pushes/deletion and enforces admins; solo-maintainer approvals remain0.
+The latest delivered private candidate is **0.1.160**, with post152recording/transport ownership, Cue/MASTER and Compact-control refinements. It remains separate from the public152download. The [update history](../../CHANGELOG.md) and [delivery receipt](../prototype/DESKTOP_160_CORE_2026-11-30.json) state exact scope. The source remains public MIT at `openplay-dj/open-play`; the organization/community move is pending in draft PR2. Main now requires PRs, blocks force pushes/deletion and enforces admins; solo-maintainer approvals remain0.
 
 Public help now includes22articles, current public152/private160status, a searchable update history and the retained89screenshot reference; see [the11Decemberpublication receipt](HELP_SITE_2026-12-11.json). This documentation pass adds no listening, hardware or new installer acceptance.
 

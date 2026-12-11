@@ -42,7 +42,7 @@ Production now has22articles, including a searchable update history; corrected p
 
 Deployed immutable content source `d72461a263781f4cc5b7e3cb5cd83ca03897eedb` through cached official Vercel CLI65.15.0 to `dpl_3eXJAbVN63DcdjmzQATrFq4qhKeu`. The production alias is anonymously accessible;12route/asset responses match reviewed bytes with security headers, including a real404. Browser search0.1.160finds5articles, mobile Contents opens and navigates to recording recovery, and temporary viewport override was reset. [Deployment and readback](../docs/delivery/HELP_SITE_2026-12-11.json).
 
-The canonical repository is still `jpoindexter/open-play`. The organization/community migration remains draft PR2; no future destination links were published. The previous stable deployment `dpl_iNA9mimBnSWt5UHDRHgVsREnCEJn` is retained for rollback.
+The canonical repository is `openplay-dj/open-play`, transferred on 11 December 2026 with original identity, history and release assets preserved. Questions/general feedback use `openplay-dj/open-play-feedback` Discussions; defects and contributions stay with source Issues/PRs. The previous stable deployment `dpl_iNA9mimBnSWt5UHDRHgVsREnCEJn` is retained for rollback.
 
 ## Content maintenance
 

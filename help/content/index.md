@@ -2,7 +2,7 @@
 
 ## Get the source or contribute
 
-Open Play is now [public on GitHub](https://github.com/jpoindexter/open-play) under the [MIT License](https://github.com/jpoindexter/open-play/blob/main/LICENSE). You can fork the code, run the browser workspace locally, report problems and contribute improvements. Start with [Source and contributions](/contributing/).
+Open Play is now [public on GitHub](https://github.com/openplay-dj/open-play) under the [MIT License](https://github.com/openplay-dj/open-play/blob/main/LICENSE). You can fork the code, run the browser workspace locally, report problems and contribute improvements. Start with [Source and contributions](/contributing/).
 
 The public download is **Open Play Preview 0.1.152** for Apple Silicon Macs. The latest delivered private Playback Test candidate is **0.1.160**; its newer fixes are not in the public installer. See [release notes and updates](/updates/) and [current limitations](/known-issues/).
 

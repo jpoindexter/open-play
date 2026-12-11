@@ -1,6 +1,6 @@
 # Open Play Mac preview
 
-[Download public preview0.1.152](https://github.com/jpoindexter/open-play/releases/tag/v0.1.152-preview.1) for Apple Silicon. This is a Developer ID signed, notarized evaluation prerelease with known listening/device/reliability limits; use the [installation manual](https://open-play-help.vercel.app/installation/).
+[Download public preview0.1.152](https://github.com/openplay-dj/open-play/releases/tag/v0.1.152-preview.1) for Apple Silicon. This is a Developer ID signed, notarized evaluation prerelease with known listening/device/reliability limits; use the [installation manual](https://open-play-help.vercel.app/installation/).
 
 Open Play Preview has a separate profile/partition/port18776. It retains the existing browser engine, controls and waveform previews. The latest delivered private Playback Test is **0.1.160** on18775; Current/Playback launchers target160. Its newer recording, transport, Cue, Sync and Compact-control changes are development work, not an update to the public152installer. [Exact160delivery and limits](../docs/prototype/DESKTOP_160_CORE_2026-11-30.json) and [update history](../CHANGELOG.md) distinguish source, muted checks and owner listening. No native audio rewrite or automatic updater is introduced.
 
