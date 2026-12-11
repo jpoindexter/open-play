@@ -1,6 +1,6 @@
 # Open Play public community
 
-Organization: **[openplay-dj](https://github.com/openplay-dj)**, created on GitHub Free on 11 December 2026. Jason is its sole owner. His primary contact email and GitHub Terms were supplied/accepted with his explicit authorization; private contact details are not part of this repository.
+Organization: **[openplay-dj](https://github.com/openplay-dj)**, created on GitHub Free on 11 December 2026. Jason is its sole owner. His primary contact email and GitHub Terms were supplied/accepted with his explicit authorization; contact details are not repeated in these community documents. Git commit metadata retains the existing account author identity.
 
 ## Public destinations
 
